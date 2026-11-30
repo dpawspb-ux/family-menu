@@ -14,12 +14,34 @@
   function priceFor(p){const id=String(p.id??p.product_id??p.sku??'');return(catalog.prices||[]).filter(x=>String(x.product_id??x.productId??x.id_product)===id).map(x=>({...x,network:x.store_name||x.store||storeName(x.store_id??x.storeId)})).filter(x=>storeKey(x.network)===$('store').value&&Number(x.price)>0).sort((a,b)=>Number(a.price)-Number(b.price))[0]}
   function tokens(s){return norm(s).split(' ').filter(x=>x.length>2&&!['натуральный','домашний','филе','для','свежий','свежая','свежие'].includes(x))}
   function score(ingredient,p){
-    const t=tokens(ingredient),name=norm(p.name),hay=norm([p.name,p.brand,p.category].join(' '));
-    if(!t.length)return 0;
+    const ing=norm(ingredient),name=norm(p.name),hay=norm([p.name,p.brand,p.category].join(' '));
+    const t=tokens(ingredient);if(!t.length)return 0;
     let hits=t.filter(x=>hay.includes(x)).length/t.length;
-    const exact=name.includes(norm(ingredient))||norm(ingredient).includes(name);
-    if(exact)hits=Math.max(hits,.96);
-    return Math.min(1,hits);
+    if(name.includes(ing)||ing.includes(name))hits=Math.max(hits,.96);
+    // Ingredient-to-retailer naming variants. The ingredient remains the anchor;
+    // these rules only recognize common catalog wording and distinguish types.
+    if(ing==='мука'&&hay.includes('мука')){
+      hits=Math.max(hits,.92);
+      if(/рисовая|кукурузная|овсяная|гречневая/.test(name))hits-=.35;
+      if(/пшеничная|высшего сорта|хлебопекарная|экстра/.test(name))hits+=.06;
+    }
+    if(ing==='овсяные хлопья'||ing==='овсянка'){
+      if(/овсян|геркулес/.test(hay))hits=Math.max(hits,.9);
+      if(/каша быстрого приготовления|мюсли|гранола/.test(name))hits-=.22;
+    }
+    if(ing==='гречневая крупа'||ing==='гречка'){
+      if(/греч/.test(hay))hits=Math.max(hits,.9);
+    }
+    if(ing==='масло'){
+      if(/подсолнечн|растительн/.test(name))hits=Math.max(hits,.95);
+      if(/сливочн|оливков|кукурузн|льнян/.test(name))hits-=.6;
+    }
+    if(/сливочное масло/.test(ing)){
+      if(/сливочн/.test(name))hits=Math.max(hits,.98);
+      if(/подсолнечн|растительн|оливков/.test(name))hits-=.6;
+    }
+    if(/колбаса вареная|колбаса вареная/.test(ing)&&/колбас/.test(name)&&/варен/.test(name))hits=Math.max(hits,.92);
+    return Math.max(0,Math.min(1,hits));
   }
   function title(p){return[p.brand,p.name].filter(Boolean).join(' ').trim()||p.title||'Без названия'}
   function collect(){const m=new Map();let saved=[];try{saved=JSON.parse(localStorage.getItem('fm-menu')||'[]')}catch{};saved.flat().forEach(r=>(r.ingredients||[]).forEach(([name,q,u])=>{const k=name+'|'+u;if(!m.has(k))m.set(k,{name,q:0,u});m.get(k).q+=q}));let pantry=[];try{pantry=(JSON.parse(localStorage.getItem('fm-settings')||'{}').pantry||[]).map(norm)}catch{};return[...m.values()].filter(x=>!pantry.some(v=>v&&norm(x.name).includes(v))).sort((a,b)=>a.name.localeCompare(b.name,'ru'))}

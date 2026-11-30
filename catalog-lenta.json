@@ -1,5 +1,5 @@
 {
-  "source": "Official retailer public catalog pages (manual compilation), offline-shopping network price reference",
+  "source": "Официальные онлайн-каталоги Пятёрочки и Ленты; обновлённая базовая подборка",
   "loadedAt": "2026-11-30",
   "stores": [
     {
@@ -579,6 +579,46 @@
       "category": "Бакалея и фрукты",
       "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
       "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "le-staple-flour-01",
+      "name": "Мука пшеничная ЛЕНТА высшего сорта 2 кг",
+      "brand": "ЛЕНТА",
+      "pack_value": 2000,
+      "pack_unit": "г",
+      "category": "Бакалея / мука",
+      "url": "https://lenta.com/catalog/muka-750",
+      "source_url": "https://lenta.com/catalog/muka-750"
+    },
+    {
+      "id": "le-staple-oats-01",
+      "name": "Хлопья овсяные ЛЕНТА Экстра 500 г",
+      "brand": "ЛЕНТА",
+      "pack_value": 500,
+      "pack_unit": "г",
+      "category": "Бакалея / овсяные хлопья",
+      "url": "https://lenta.com/product/hlopya-ovsyanye-rossiya-500g-709949/",
+      "source_url": "https://lenta.com/product/hlopya-ovsyanye-rossiya-500g-709949/"
+    },
+    {
+      "id": "le-staple-oil-01",
+      "name": "Масло подсолнечное ЛЕНТА рафинированное 1 л",
+      "brand": "ЛЕНТА",
+      "pack_value": 1000,
+      "pack_unit": "мл",
+      "category": "Масла",
+      "url": "https://lenta.com/product/maslo-podsolnechnoe-raf-dezodor-vysshijj-sort-rossiya-1000ml-62861/",
+      "source_url": "https://lenta.com/product/maslo-podsolnechnoe-raf-dezodor-vysshijj-sort-rossiya-1000ml-62861/"
+    },
+    {
+      "id": "le-staple-sausage-01",
+      "name": "Колбаса варёная ЛЕНТА Докторская ГОСТ 500 г",
+      "brand": "ЛЕНТА",
+      "pack_value": 500,
+      "pack_unit": "г",
+      "category": "Колбасы",
+      "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-pa-var-rossiya-500g-381301/",
+      "source_url": "https://lenta.com/product/kolbasa-doktorskaya-gost-pa-var-rossiya-500g-381301/"
     }
   ],
   "prices": [
@@ -1037,6 +1077,38 @@
       "date": "2026-11-30",
       "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
       "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "le-staple-flour-01",
+      "store_id": "lenta",
+      "price": 84.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/muka-750",
+      "price_note": "Цена каталога сети, зафиксирована 30.11.2026; может меняться, проверьте в магазине."
+    },
+    {
+      "product_id": "le-staple-oats-01",
+      "store_id": "lenta",
+      "price": 44.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/product/hlopya-ovsyanye-rossiya-500g-709949/",
+      "price_note": "Цена каталога сети, зафиксирована 30.11.2026; может меняться, проверьте в магазине."
+    },
+    {
+      "product_id": "le-staple-oil-01",
+      "store_id": "lenta",
+      "price": 114.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/maslo-204020826/",
+      "price_note": "Цена каталога сети, зафиксирована 30.11.2026; может меняться, проверьте в магазине."
+    },
+    {
+      "product_id": "le-staple-sausage-01",
+      "store_id": "lenta",
+      "price": 179.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/product/kolbasa-doktorskaya-gost-pa-var-rossiya-500g-381301/",
+      "price_note": "Цена каталога сети, зафиксирована 30.11.2026; может меняться, проверьте в магазине."
     }
   ]
 }

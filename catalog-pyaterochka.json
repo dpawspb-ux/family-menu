@@ -1,5 +1,5 @@
 {
-  "source": "Official retailer public catalog pages (manual compilation), offline-shopping network price reference",
+  "source": "Официальные онлайн-каталоги Пятёрочки и Ленты; обновлённая базовая подборка",
   "loadedAt": "2026-11-30",
   "stores": [
     {
@@ -599,6 +599,46 @@
       "category": "Овощи и фрукты",
       "url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
       "source_url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/"
+    },
+    {
+      "id": "py-staple-flour-01",
+      "name": "Мука пшеничная Селяночка высшего сорта 1 кг",
+      "brand": "Селяночка",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Бакалея / мука",
+      "url": "https://5ka.ru/catalog/moloko-i-muka--251C66276/",
+      "source_url": "https://5ka.ru/catalog/moloko-i-muka--251C66276/"
+    },
+    {
+      "id": "py-staple-oats-01",
+      "name": "Хлопья овсяные Селяночка Геркулес 500 г",
+      "brand": "Селяночка",
+      "pack_value": 500,
+      "pack_unit": "г",
+      "category": "Бакалея / овсяные хлопья",
+      "url": "https://5ka.ru/catalog/iz-tselnogo-zerna--251C66446/",
+      "source_url": "https://5ka.ru/catalog/iz-tselnogo-zerna--251C66446/"
+    },
+    {
+      "id": "py-staple-oil-01",
+      "name": "Масло подсолнечное Селяночка рафинированное 1 л",
+      "brand": "Селяночка",
+      "pack_value": 1000,
+      "pack_unit": "мл",
+      "category": "Масла",
+      "url": "https://5ka.ru/catalog/podsolnechnoe-maslo--251C53469/",
+      "source_url": "https://5ka.ru/catalog/podsolnechnoe-maslo--251C53469/"
+    },
+    {
+      "id": "py-staple-sausage-01",
+      "name": "Колбаса варёная Вязанка Филейская 450 г",
+      "brand": "Вязанка",
+      "pack_value": 450,
+      "pack_unit": "г",
+      "category": "Колбасы",
+      "url": "https://5ka.ru/tags/varenaya-kolbasa/",
+      "source_url": "https://5ka.ru/tags/varenaya-kolbasa/"
     }
   ],
   "prices": [
@@ -1073,6 +1113,38 @@
       "date": "2026-11-30",
       "source": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
       "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "py-staple-flour-01",
+      "store_id": "pyaterochka",
+      "price": 69.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/moloko-i-muka--251C66276/",
+      "price_note": "Цена каталога сети, зафиксирована 30.11.2026; может меняться, проверьте в магазине."
+    },
+    {
+      "product_id": "py-staple-oats-01",
+      "store_id": "pyaterochka",
+      "price": 66.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/iz-tselnogo-zerna--251C66446/",
+      "price_note": "Цена каталога сети, зафиксирована 30.11.2026; может меняться, проверьте в магазине."
+    },
+    {
+      "product_id": "py-staple-oil-01",
+      "store_id": "pyaterochka",
+      "price": 152.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/podsolnechnoe-maslo--251C53469/",
+      "price_note": "Цена каталога сети, зафиксирована 30.11.2026; может меняться, проверьте в магазине."
+    },
+    {
+      "product_id": "py-staple-sausage-01",
+      "store_id": "pyaterochka",
+      "price": 129.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/tags/varenaya-kolbasa/",
+      "price_note": "Цена каталога сети, зафиксирована 30.11.2026; может меняться, проверьте в магазине."
     }
   ]
 }
