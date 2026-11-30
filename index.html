@@ -2,11 +2,14 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f5f2eb"><title>Семейное меню</title>
+  <meta name="theme-color" content="#f5f5f7"><title>Семейное меню</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top"><div class="brand">🍲 <span>Семейное меню</span></div><div class="sub">Планируем вкусно и без лишних покупок</div></header>
+<header class="top">
+  <div class="brand"><span class="brand-icon" aria-hidden="true">fm</span><span>Семейное меню</span></div>
+  <div class="sub">Ваш план питания · на каждый день</div>
+</header>
 <main class="layout">
   <aside class="panel settings">
     <h1>Настройки меню</h1>
@@ -24,9 +27,9 @@
     <button class="secondary" id="reset">Сбросить настройки</button>
   </aside>
   <section class="content">
-    <div class="sectionhead"><div><h2>Меню на неделю</h2><p id="summary">На 2 взрослых и ребёнка 8 лет</p></div><button class="secondary" id="print">Печать</button></div>
+    <div class="sectionhead"><div><h2>Ваше меню</h2><p id="summary">На 2 взрослых и ребёнка 8 лет</p></div><button class="secondary" id="print">Печать</button></div>
     <div id="menu" class="menu"><div class="empty">Нажмите «Составить меню», чтобы получить план питания.</div></div>
-    <section class="panel shopping"><div class="sectionhead"><div><h2>Список покупок</h2><p>Ингредиенты из выбранного меню, объединённые по продуктам</p></div><button class="secondary" id="clearChecked">Снять отметки</button></div><div id="shoppingList"><p class="empty">Список появится после генерации меню.</p></div></section>
+    <section class="panel shopping"><div class="sectionhead"><div><h2>Покупки</h2><p>Всё необходимое — в одном списке</p></div><button class="secondary" id="clearChecked">Снять отметки</button></div><div id="shoppingList"><p class="empty">Список появится после генерации меню.</p></div></section>
   </section>
 </main>
 <footer>Прототип · Цены и наличие в магазинах пока не подключены</footer>
