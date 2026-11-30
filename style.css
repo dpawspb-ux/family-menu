@@ -227,3 +227,8 @@ footer{max-width:1440px;margin:0 auto;text-align:center;color:#8a8a90;font-size:
 .settings .preference-group.group-diet>small{display:block;color:#777780;font-size:12px;line-height:1.45;margin:5px 0}
 .settings .preference-group.group-diet .diet-options{margin:11px 0}
 .settings .preference-group.group-diet .diet-choice{border-radius:12px;padding:11px 13px}
+
+.repeat-rule-note{font-size:12px;line-height:1.5;color:#777780;margin:6px 0 12px}
+
+.estimated-row{background:#fbfaf7}
+.estimated-badge{display:inline-block;font-size:11px;color:#806b3e;background:#f5eddb;border:1px solid #e8d9b8;padding:4px 8px;border-radius:8px;margin-bottom:7px}

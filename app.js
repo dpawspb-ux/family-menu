@@ -109,7 +109,8 @@ function scaleRecipe(r,mult){return {...r,ingredients:r.ingredients.map(([n,q,u]
 const childSnacks=[
  {id:'snack-yogurt',name:'Перекус: йогурт и банан',type:'Перекус',time:2,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'Без приготовления',cost:95,childOnly:true,ingredients:[['Йогурт натуральный',1,'шт'],['Банан',1,'шт']],steps:['Подайте йогурт и нарезанный банан.']},
  {id:'snack-sandwich',name:'Перекус: бутерброд с сыром',type:'Перекус',time:5,cuisine:'Домашняя кухня',flavors:['Сырный'],method:'Без приготовления',cost:75,childOnly:true,ingredients:[['Хлеб',2,'ломтик'],['Сыр',30,'г'],['Огурец',30,'г']],steps:['Соберите небольшой бутерброд, добавьте огурец.']},
- {id:'snack-pirozhok',name:'Перекус: готовый пирожок и напиток',type:'Перекус',time:2,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'Без приготовления',cost:100,childOnly:true,ingredients:[['Пирожок готовый',1,'шт'],['Кефир',200,'мл']],steps:['Возьмите готовый пирожок из магазина и подайте с кефиром.']}
+ {id:'snack-pirozhok',name:'Перекус: готовый пирожок и напиток',type:'Перекус',time:2,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'Без приготовления',cost:100,childOnly:true,ingredients:[['Пирожок готовый',1,'шт'],['Кефир',200,'мл']],steps:['Возьмите готовый пирожок из магазина и подайте с кефиром.']},
+ {id:'snack-fruit-yogurt',name:'Перекус: фрукт и творожок',type:'Перекус',time:2,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'Без приготовления',cost:90,childOnly:true,ingredients:[['Яблоко',1,'шт'],['Творожок детский',1,'шт']],steps:['Помойте фрукт и подайте с творожком.']}
 ];
 function makeMenu(){
   let eligible=recipes.filter(r=>!r.childOnly&&r.time<=settings.time&&!isExcluded(r)&&!restricted(r)&&!dietRestricted(r)&&(!window.fmCatalogRecipeCoverage||window.fmCatalogRecipeCoverage(r)>0));
@@ -117,7 +118,10 @@ function makeMenu(){
   if(!eligible.length){$('menu').innerHTML='<div class="empty">Нет блюд с текущими ограничениями. Увеличьте время или измените предпочтения.</div>';menu=[];save();renderShopping();return}
   const budget=Number(settings.budget)||0, mealCount=settings.days*3;
   const mealBudget=budget>0?budget/mealCount:Infinity;
-  let used=new Set(),total=0;menu=[];
+  let used=new Set(),usedCounts=new Map(),total=0;menu=[];
+  const maxRecipeRepeats=2;
+  const canRepeat=r=>(usedCounts.get(r.id)||0)<maxRecipeRepeats;
+  const markUsed=r=>{used.add(r.id);usedCounts.set(r.id,(usedCounts.get(r.id)||0)+1)};
   // Planned leftovers: cook a larger base portion at dinner, then use it as the foundation of next day's lunch.
   const bases=eligible.filter(r=>r.leftoverKey&&eligible.some(f=>f.usesLeftover===r.leftoverKey&&f.type==='Обед'));
   const carryPlans=new Map(),basePlans=new Map();
@@ -134,7 +138,7 @@ function makeMenu(){
     for(const type of ['Завтрак','Обед','Ужин']){
       if((type==='Обед'||type==='Ужин')&&skippedMeals[d]?.includes(type))continue;
       let forced=type==='Обед'?carryPlans.get(d):type==='Ужин'?basePlans.get(d):null;
-      let pool=forced?[forced]:eligible.filter(r=>r.type===type&&!used.has(r.id));
+      let pool=forced?(canRepeat(forced)?[forced]:[]):eligible.filter(r=>r.type===type&&canRepeat(r));
       if(type==='Завтрак'&&!forced){
         const date=new Date();date.setDate(date.getDate()+d);
         const weekday=date.getDay(),isWeekend=weekday===0||weekday===6;
@@ -143,28 +147,32 @@ function makeMenu(){
           if(simple.length)pool=simple;
         }
       }
-      if(!pool.length)pool=eligible.filter(r=>r.type===type);
+      if(!pool.length)pool=eligible.filter(r=>r.type===type&&canRepeat(r));
       if(!pool.length)continue;
       const remaining=budget>0?Math.max(0,budget-total):Infinity;
       pool.sort((a,b)=>score(b,used,remaining,mealBudget)-score(a,used,remaining,mealBudget));
-      const r=scaleRecipe(pool[0],familyScale());used.add(r.id);total+=r.cost;
+      const r=scaleRecipe(pool[0],familyScale());markUsed(r);total+=r.cost;
       day.push({...r,day:d+1,meal:type,plannedLeftover:!!(r.leftoverKey||r.usesLeftover)});
     }
     if(Number(settings.children)>0&&settings.childMenu!==false){
       for(const type of ['Завтрак','Обед','Ужин']){
         if((type==='Обед'||type==='Ужин')&&skippedMeals[d]?.includes(type))continue;
         const cp=recipes.filter(r=>r.childOnly&&r.type===type&&r.time<=settings.time&&!isExcluded(r)&&!restricted(r)&&!dietRestricted(r)&&(!window.fmCatalogRecipeCoverage||window.fmCatalogRecipeCoverage(r)>0));
-        if(cp.length){
-          const ix=(d*2+(type==='Завтрак'?0:type==='Обед'?1:2))%cp.length;
-          const childDish=scaleRecipe(cp[ix],Number(settings.children)||1);total+=childDish.cost;
+        const childAvailable=cp.filter(r=>canRepeat(r));
+        if(childAvailable.length){
+          const ix=(d*2+(type==='Завтрак'?0:type==='Обед'?1:2))%childAvailable.length;
+          const chosenChild=childAvailable[ix];markUsed(chosenChild);
+          const childDish=scaleRecipe(chosenChild,Number(settings.children)||1);total+=childDish.cost;
           day.push({...childDish,day:d+1,meal:`Ребёнку · ${type}`,childOnly:true,plannedLeftover:false});
         }
       }
     }
     if(Number(settings.children)>0&&settings.childSnack!==false){
-      const snackPool=childSnacks.filter(s=>!dietRestricted(s));
-      const snack=(snackPool.length?snackPool:[{id:'snack-fruit',name:'Перекус: фрукты',type:'Перекус',time:2,cost:60,childOnly:true,ingredients:[['Банан',1,'шт'],['Яблоко',1,'шт']],steps:['Помойте и нарежьте фрукты.']}])[d%(snackPool.length||1)];
-      day.push({...scaleRecipe(snack,Number(settings.children)||1),day:d+1,meal:'Перекус ребёнку',childOnly:true,plannedLeftover:false});
+      const snackPool=childSnacks.filter(s=>!dietRestricted(s)&&canRepeat(s));
+      if(snackPool.length){
+        const snack=snackPool[d%snackPool.length];markUsed(snack);
+        day.push({...scaleRecipe(snack,Number(settings.children)||1),day:d+1,meal:'Перекус ребёнку',childOnly:true,plannedLeftover:false});
+      }
     }
     menu.push(day);
   }
@@ -175,7 +183,17 @@ function makeMenu(){
 }
 function renderMenu(){if(!menu.length)return;let html='';menu.forEach((day,i)=>{const skips=skippedMeals[i]||[];html+=`<article class="day"><h3>День ${i+1}</h3><div class="day-meal-controls"><span>Не планировать:</span><button type="button" class="skip-meal ${skips.includes('Обед')?'active':''}" data-day="${i}" data-type="Обед" aria-pressed="${skips.includes('Обед')}">Обед</button><button type="button" class="skip-meal ${skips.includes('Ужин')?'active':''}" data-day="${i}" data-type="Ужин" aria-pressed="${skips.includes('Ужин')}">Ужин</button></div>`;day.forEach(r=>{html+=`<div class="meal"><div class="mealtype">${r.meal}</div><div><div class="mealname">${r.name}${r.childOnly?'<span class="child-badge">Детское блюдо</span>':''}</div><div class="meta">${r.time} мин · ${r.method} · условно ${r.cost} ₽</div>${r.leftoverTitle?`<div class="meal-note">${r.leftoverTitle}</div>`:''}<details class="recipe"><summary>Рецепт и ингредиенты</summary><strong>Ингредиенты на семью</strong><ul>${r.ingredients.map(x=>`<li>${x[0]} — ${x[1]} ${x[2]}</li>`).join('')}</ul><strong>Приготовление</strong><ol>${r.steps.map(s=>`<li>${s}</li>`).join('')}</ol></details>${r.childOnly?'':'<button class="replace" data-id="'+r.id+'" data-day="'+i+'" data-meal="'+r.meal+'">Заменить блюдо</button>'}</div></div>`});html+='</article>'});$('menu').innerHTML=html;$('menu').querySelectorAll('.replace').forEach(b=>b.onclick=()=>replaceMeal(+b.dataset.day,b.dataset.meal,+b.dataset.id));
 $('menu').querySelectorAll('.skip-meal').forEach(b=>b.onclick=()=>{const d=+b.dataset.day,t=b.dataset.type;skippedMeals[d]=skippedMeals[d]||[];skippedMeals[d]=skippedMeals[d].includes(t)?skippedMeals[d].filter(x=>x!==t):[...skippedMeals[d],t];localStorage.setItem('fm-skipped-meals',JSON.stringify(skippedMeals));makeMenu()})}
-function replaceMeal(day,meal,id){let blocked=new Set(menu.flat().filter(x=>x.id!==id).map(x=>x.id));let pool=recipes.filter(r=>r.type===meal&&r.id!==id&&!blocked.has(r.id)&&r.time<=settings.time&&!isExcluded(r)&&!restricted(r)&&!dietRestricted(r)&&(!window.fmCatalogRecipeCoverage||window.fmCatalogRecipeCoverage(r)>0));if(!pool.length)pool=recipes.filter(r=>r.type===meal&&r.id!==id&&r.time<=settings.time&&!isExcluded(r)&&!restricted(r)&&!dietRestricted(r)&&(!window.fmCatalogRecipeCoverage||window.fmCatalogRecipeCoverage(r)>0));if(!pool.length){alert('Нет подходящей замены. Попробуйте изменить фильтры.');return}menu[day]=menu[day].map(x=>x.meal===meal?pool.sort((a,b)=>score(b,new Set()))[0]:x);save();renderMenu();renderShopping()}
+function replaceMeal(day,meal,id){
+  const current=menu[day].find(x=>x.meal===meal);
+  const oldId=current?.id;
+  const counts=new Map();
+  menu.flat().filter(x=>!x.childOnly&&x.id!==oldId).forEach(x=>counts.set(x.id,(counts.get(x.id)||0)+1));
+  const pool=recipes.filter(r=>r.type===meal&&r.id!==oldId&&(counts.get(r.id)||0)<2&&r.time<=settings.time&&!isExcluded(r)&&!restricted(r)&&!dietRestricted(r)&&(!window.fmCatalogRecipeCoverage||window.fmCatalogRecipeCoverage(r)>0));
+  if(!pool.length){alert('Не осталось подходящей замены без превышения лимита: одно блюдо — максимум 2 раза за план. Измените фильтры или период.');return}
+  const picked=pool.sort((a,b)=>score(b,new Set()))[0];
+  menu[day]=menu[day].map(x=>x.meal===meal?{...scaleRecipe(picked,familyScale()),day:x.day,meal:x.meal,plannedLeftover:!!(picked.leftoverKey||picked.usesLeftover)}:x);
+  save();renderMenu();renderShopping()
+}
 function renderShopping(){if(!menu.length)return;let map=new Map();menu.flat().forEach(r=>r.ingredients.forEach(([name,q,u])=>{let key=name+'|'+u;if(!map.has(key))map.set(key,{name,q:0,u});map.get(key).q+=q}));let items=[...map.values()].sort((a,b)=>a.name.localeCompare(b.name,'ru'));let pantry=(settings.pantry||[]).map(normalized);let html='<div class="shopping-list">';items.forEach((x,i)=>{let key=x.name+'|'+x.u;if(pantry.some(v=>v&&normalized(x.name).includes(v)))return;let ck=checked.includes(key);html+=`<label class="grocery ${ck?'checked':''}"><input type="checkbox" data-key="${key.replace(/"/g,'&quot;')}" ${ck?'checked':''}><span>${x.name} — ${Number(x.q.toFixed(2))} ${x.u}</span></label>`});html+='</div>';$('shoppingList').innerHTML=html;$('shoppingList').querySelectorAll('input').forEach(c=>c.onchange=()=>{let k=c.dataset.key;checked=c.checked?[...checked,k]:checked.filter(x=>x!==k);save();renderShopping()})}
 $('generate').onclick=makeMenu;$('print').onclick=()=>window.print();$('clearChecked').onclick=()=>{checked=[];save();renderShopping()};$('reset').onclick=()=>{if(confirm('Сбросить настройки к первоначальным?')){settings=structuredClone(defaultSettings);menu=[];checked=[];save();location.reload()}};
 renderAllChips();renderDietModes();if(menu.length){renderMenu();renderShopping();$('summary').textContent=`Сохранённое меню · ${menu.length} дней · магазин: ${$('store').selectedOptions[0].text}. Цены пока демонстрационные.`}

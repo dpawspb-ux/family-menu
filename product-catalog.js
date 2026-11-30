@@ -44,6 +44,53 @@
     return Math.max(0,Math.min(1,hits));
   }
   function title(p){return[p.brand,p.name].filter(Boolean).join(' ').trim()||p.title||'Без названия'}
+  // Broad ingredient-level reference pricing (SPb retail ballpark, RUB).
+  // Used when exact product/brand/package is absent from the source catalog.
+  const EST_PRICE={
+    'банан':145,'брокколи':260,'бульон вода':8,'вермишель':95,'вода':5,
+    'гречка':115,'гречневая крупа':115,'зелень':420,'йогурт натуральный':210,
+    'кабачок':160,'картофель':55,'кефир':105,'колбаса вареная':520,
+    'куриное филе':490,'курица':330,'курица на кости':270,'лимон':190,
+    'лук':55,'масло':165,'молоко':95,'морковь':60,'мука':65,'мед':650,
+    'овсяные хлопья':115,'огурец':190,'оливковое масло':850,
+    'панировочные сухари':180,'паста':145,'пирожок готовый':75,
+    'помидор':260,'рис':115,'салатные листья':520,'сливки':320,
+    'сливочное масло':950,'сметана':260,'соевый соус':260,'сосиски':460,
+    'сыр':750,'творог':420,'творожок детский':55,'томаты':210,
+    'филе белой рыбы':650,'филе лосося':1450,'хлеб':75,'чеснок':260,
+    'шпинат':500,'яблоко':145,'ягоды':650,'яйцо':16
+  };
+  function estimateIngredient(i){
+    const key=norm(i.name).replace(/ё/g,'е');
+    let rate=EST_PRICE[key];
+    if(rate==null){
+      const rules=[
+        [/куриц|птиц/,'курица'],[/рыб|треск|минтай/,'филе белой рыбы'],[/лосос|семг/,'филе лосося'],
+        [/молок/,'молоко'],[/кефир/,'кефир'],[/творог/,'творог'],[/сыр/,'сыр'],
+        [/масло сливочн/,'сливочное масло'],[/масло|жир/,'масло'],[/мук/,'мука'],
+        [/круп|греч/,'гречка'],[/овсян|геркулес/,'овсяные хлопья'],[/рис/,'рис'],
+        [/картоф/,'картофель'],[/морков/,'морковь'],[/лук/,'лук'],[/яйц/,'яйцо'],
+        [/колбас/,'колбаса вареная'],[/сосиск/,'сосиски'],[/хлеб|батон/,'хлеб'],
+        [/томат|помидор/,'помидор'],[/огур/,'огурец'],[/яблок/,'яблоко'],[/банан/,'банан'],
+        [/сметан/,'сметана'],[/сливк/,'сливки'],[/паст|макарон/,'паста'],[/зелень|укроп|петруш/,'зелень'],
+        [/сухар/,'панировочные сухари'],[/чеснок/,'чеснок'],[/мед|мёд/,'мед']
+      ];
+      for(const [re,k] of rules)if(re.test(key)){rate=EST_PRICE[k];break}
+    }
+    if(rate==null)rate=220; // conservative mixed-grocery fallback
+    let amount=Number(i.q)||0, unit=norm(i.u);
+    let cost;
+    if(['г','гр','g'].includes(unit))cost=amount*rate/1000;
+    else if(['мл','ml'].includes(unit))cost=amount*rate/1000;
+    else if(['л'].includes(unit))cost=amount*rate;
+    else if(['кг'].includes(unit))cost=amount*rate;
+    else if(['шт','штука','штук'].includes(unit))cost=amount*rate;
+    else if(unit==='ломтик')cost=amount*rate/12;
+    else if(unit==='зубчик')cost=amount*rate/15;
+    else cost=amount*rate;
+    return {rate,cost:Math.max(0,cost),category:'Ориентир по категории',unitPriceLabel:unit==='г'||unit==='мл'?`${rate} ₽/кг или л`:`${rate} ₽/ед.`};
+  }
+
   function collect(){const m=new Map();let saved=[];try{saved=JSON.parse(localStorage.getItem('fm-menu')||'[]')}catch{};saved.flat().forEach(r=>(r.ingredients||[]).forEach(([name,q,u])=>{const k=name+'|'+u;if(!m.has(k))m.set(k,{name,q:0,u});m.get(k).q+=q}));let pantry=[];try{pantry=(JSON.parse(localStorage.getItem('fm-settings')||'{}').pantry||[]).map(norm)}catch{};return[...m.values()].filter(x=>!pantry.some(v=>v&&norm(x.name).includes(v))).sort((a,b)=>a.name.localeCompare(b.name,'ru'))}
   function pack(p){let n=Number(p.pack_value??p.package_value??p.amount??p.volume),u=norm(p.pack_unit??p.package_unit??p.unit);if(!n)return null;if(u==='кг'||u==='kg')return{n:n*1000,u:'г'};if(u==='л'||u==='l')return{n:n*1000,u:'мл'};if(u==='г'||u==='g')return{n,u:'г'};if(u==='мл'||u==='ml')return{n,u:'мл'};if(u.includes('шт')||u==='pcs')return{n,u:'шт'};return{n,u:p.pack_unit||p.unit||''}}
   function unitPack(p){
@@ -57,23 +104,25 @@
     return{n,u:p.pack_unit||p.unit||''};
   }
   function calculate(){
-    const items=collect(),rows=[];let total=0,matched=0;
+    const items=collect(),rows=[];let total=0,matched=0,estimated=0;
     items.forEach(i=>{
       const cs=(catalog.products||[]).map(p=>({p,s:score(i.name,p),pr:priceFor(p)}))
         .filter(x=>x.s>=.34&&x.pr).sort((a,b)=>b.s-a.s||Number(a.pr.price)-Number(b.pr.price));
       const picked=cs.find(x=>String(x.p.id??x.p.product_id??x.p.sku)===String(chosen[i.name]))||cs[0];
-      if(!picked){rows.push({i,cs,picked:null,amount:null});return}
+      if(!picked){
+        const est=estimateIngredient(i);total+=est.cost;estimated++;
+        rows.push({i,cs,picked:null,estimate:est,cost:est.cost});return
+      }
       matched++;
       const pk=unitPack(picked.p);let packs=1,cost=Number(picked.pr.price);
       if(pk&&pk.u===i.u&&pk.n>0){packs=Math.ceil(i.q/pk.n);cost=packs*Number(picked.pr.price)}
       total+=cost;rows.push({i,cs,picked,pk,packs,cost});
     });
-    return{items,rows,total,matched,coverage:items.length?matched/items.length:0};
+    return{items,rows,total,matched,estimated,coverage:items.length?(matched+estimated)/items.length:0};
   }
   window.fmCatalogRecipeCoverage=recipe=>{
-    const ins=recipe.ingredients||[];if(!ins.length)return 0;if(!catalog.products?.length)return 1;
-    const available=ins.filter(([name])=>(catalog.products||[]).some(prod=>score(name,prod)>=.34&&priceFor(prod))).length;
-    return available/ins.length;
+    // Generic category estimates cover ingredients even when exact SKUs aren't in the uploaded catalog.
+    return (recipe.ingredients||[]).length?1:0;
   };
   function render(){
     const out=$('productMatches');if(!out)return;
@@ -82,14 +131,14 @@
     if(totalEl){
       const amount=calc.total.toLocaleString('ru-RU',{maximumFractionDigits:2});
       totalEl.innerHTML=items.length
-        ?`<div class="basket-total-main">Ориентировочная стоимость упаковок: <strong>${amount} ₽</strong></div><div class="basket-total-sub">Подобрано ${calc.matched} из ${items.length} ингредиентов для сети ${esc($('store').selectedOptions[0].text)}. ${calc.matched<items.length?'По непокрытым позициям цена не добавлена.':''} Считаем целые упаковки, это оценка покупки, не стоимость съеденной порции.</div>`
+        ?`<div class="basket-total-main">Ориентировочная стоимость упаковок: <strong>${amount} ₽</strong></div><div class="basket-total-sub">Точные товары: ${calc.matched}; ориентировочные цены по категориям: ${calc.estimated}; всего учтено ${calc.matched+calc.estimated} из ${items.length}. Для отсутствующих карточек использована усреднённая цена ингредиента, без бренда и фасовки. Точная стоимость упаковок по найденным товарам плюс оценка недостающих продуктов.</div>`
         :'Составьте меню — рассчитаем примерную стоимость корзины.';
     }
     if(!items.length){out.innerHTML='';return}
     if(!catalog.products?.length){$('catalogStatus').textContent='Общий каталог products.json не загрузился. Проверьте, что файл лежит в корне GitHub Pages.';out.innerHTML='';return}
-    $('catalogStatus').textContent=`Каталог загружен автоматически · ${catalog.products.length} товарных позиций · выбранная сеть: ${$('store').selectedOptions[0].text} · дата каталога: ${esc(catalog.loadedAt||'не указана')}.`;
+    $('catalogStatus').textContent=`Каталог товаров загружен автоматически · ${catalog.products.length} карточек · для остальных ингредиентов применяется ориентир по категории · выбранная сеть: ${$('store').selectedOptions[0].text} · дата каталога: ${esc(catalog.loadedAt||'не указана')}.`;
     out.innerHTML=calc.rows.map(({i,cs,picked,pk,packs,cost})=>{
-      if(!picked)return`<article class="product-row"><div><strong>${esc(i.name)}</strong><small>Потребность: ${i.q} ${esc(i.u)}</small></div><span class="match-muted">В каталоге выбранной сети подходящий товар не найден</span></article>`;
+      if(!picked){const est=estimateIngredient(i);return`<article class="product-row estimated-row"><div class="product-ingredient"><strong>${esc(i.name)}</strong><small>Потребность: ${i.q} ${esc(i.u)}</small></div><div class="real-product"><span class="estimated-badge">Ориентировочная цена · без привязки к товару</span><div class="product-cost"><b>≈ ${est.rate.toLocaleString('ru-RU')} ₽ / кг, л или единицу</b><span>В расчёт корзины: ≈ ${est.cost.toLocaleString('ru-RU',{maximumFractionDigits:2})} ₽</span></div><small>Средняя ориентировочная цена по категории для обычного магазина; фасовка и конкретный бренд не учитываются.</small></div></article>`;}
       const p=picked.p,pr=picked.pr,url=p.url||p.product_url||p.link;
       const link=url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(title(p))}</a>`:esc(title(p));
       const count=pk&&pk.u===i.u?`${packs} уп.`:'1 уп. (фасовка не сопоставлена)';
@@ -103,7 +152,7 @@
     const summary=$('summary');
     if(summary&&calc.items.length){
       const budget=Number(JSON.parse(localStorage.getItem('fm-settings')||'{}').budget)||0;
-      summary.textContent=`Меню на ${menuDays()} дней · магазин: ${$('store').selectedOptions[0].text} · ориентировочная корзина ${calc.total.toLocaleString('ru-RU',{maximumFractionDigits:2})} ₽ (${calc.matched}/${calc.items.length} позиций с ценой)${budget?` · бюджет ${budget.toLocaleString('ru-RU')} ₽`:''}.`;
+      summary.textContent=`Меню на ${menuDays()} дней · магазин: ${$('store').selectedOptions[0].text} · ориентировочная корзина ${calc.total.toLocaleString('ru-RU',{maximumFractionDigits:2})} ₽ (точные товары: ${calc.matched}, оценка по категориям: ${calc.estimated})${budget?` · бюджет ${budget.toLocaleString('ru-RU')} ₽`:''}.`;
     }
   }
   function menuDays(){try{return JSON.parse(localStorage.getItem('fm-settings')||'{}').days||7}catch{return 7}}
