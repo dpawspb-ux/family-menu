@@ -1,9 +1,9 @@
 
 :root{
   color-scheme:light;
-  --canvas:#f5f5f7;
+  --canvas:#e9e9ee;
   --surface:#fff;
-  --surface-soft:#f5f5f7;
+  --surface-soft:#f0f0f4;
   --ink:#1d1d1f;
   --muted:#6e6e73;
   --line:#d2d2d7;
@@ -38,7 +38,7 @@ button{transition:background .18s ease,border-color .18s ease,transform .18s eas
   display:grid;grid-template-columns:310px minmax(0,1fr);gap:26px;align-items:start;
 }
 .panel,.day{
-  background:var(--surface);border:1px solid rgba(0,0,0,.045);
+  background:var(--surface);border:1px solid rgba(0,0,0,.07);
   border-radius:var(--radius);box-shadow:var(--shadow);
 }
 .settings{
@@ -141,3 +141,52 @@ footer{max-width:1440px;margin:0 auto;text-align:center;color:#8a8a90;font-size:
   .layout{display:block;padding:0}.panel,.day{box-shadow:none;border:1px solid #ddd;break-inside:avoid}
   .recipe[open]{display:block}.top{padding:0 0 20px}
 }
+
+/* Product catalog: actual item match first, price second */
+.catalog-panel{margin-top:22px;padding:18px;border:1px solid #e6e6ea;border-radius:20px;background:#fff}
+.catalog-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.catalog-head h3{margin:0 0 5px;font-size:18px}.catalog-head p{margin:0;color:#777;font-size:13px}
+.catalog-upload{display:inline-flex;align-items:center;padding:10px 14px;border:1px solid #ddd;border-radius:12px;cursor:pointer;font-size:13px;background:#fafafa}
+.catalog-upload input{display:none}.catalog-status{margin:14px 0;padding:12px;background:#f6f6f8;border-radius:12px;color:#666;font-size:13px;line-height:1.5}
+.product-row{display:grid;grid-template-columns:minmax(130px,.7fr) minmax(0,1.3fr);gap:12px;padding:14px 0;border-bottom:1px solid #eee}
+.product-row strong{display:block}.product-row small{display:block;color:#777;font-size:12px;margin-top:5px;line-height:1.4}
+.product-ingredient{font-size:14px}.real-product{font-size:14px;min-width:0}.real-product a{color:#1769aa;text-decoration:none}.product-cost{display:flex;flex-direction:column;gap:4px;margin:9px 0;font-size:13px}
+.match-confidence{color:#8a6b30!important}.match-muted{color:#888;font-size:12px}
+.candidate-list{margin-top:9px}.candidate-list summary{cursor:pointer;color:#666;font-size:12px}.candidate{display:block;width:100%;text-align:left;margin-top:6px;padding:8px;border:1px solid #eee;border-radius:9px;background:#fafafa;font-size:12px;cursor:pointer}
+@media(max-width:620px){.product-row{grid-template-columns:1fr;gap:7px}.catalog-panel{padding:14px}}
+
+.family-settings{padding:14px 0;border-bottom:1px solid #e8e8ec;margin-bottom:12px}
+.family-settings h3{margin:0 0 12px;font-size:16px}
+.family-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.family-grid label{font-size:13px}.family-grid input,.family-grid select{margin-top:5px;width:100%;box-sizing:border-box}
+.family-grid label:last-child{grid-column:1/-1}
+.child-menu-toggle{display:flex;align-items:center;gap:8px;margin:12px 0 6px;font-size:13px}
+.child-menu-toggle input{width:auto;margin:0}
+.family-settings>small{display:block;color:#777;font-size:12px;line-height:1.45}
+.child-badge{display:inline-block;margin-left:6px;padding:3px 7px;border-radius:8px;background:#fff2d9;color:#8a5d17;font-size:11px}
+.catalog-source{font-size:12px;line-height:1.5;color:#777;margin:12px 0}.catalog-source a{color:#1769aa}
+
+/* Settings groups: separated visual blocks, similar to the day cards */
+.settings label.preference-group{
+  display:block;margin:16px -5px 0;padding:13px 12px 14px;
+  border:1px solid #d5d5dd;border-radius:16px;
+  background:linear-gradient(180deg,#f8f8fa 0%,#f0f0f4 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 3px rgba(20,20,30,.035);
+}
+.settings label.preference-group::first-line{font-weight:700}
+.preference-group .chips{margin-top:11px;gap:8px}
+.preference-group small{margin-top:6px}
+.group-cuisine{border-left:3px solid #7aa9e8!important}
+.group-flavors{border-left:3px solid #e6b56c!important}
+.group-methods{border-left:3px solid #7ab9a4!important}
+.group-excluded{border-left:3px solid #d77c7c!important}
+.group-restrictions{border-left:3px solid #a68bd9!important}
+.settings .family-settings{
+  background:#f3f3f6;border:1px solid #d8d8df;border-radius:16px;
+  padding:15px;margin:17px 0 14px;
+}
+.settings .family-settings h3{
+  display:inline-block;margin:0 0 8px;padding:5px 10px;
+  border-radius:9px;background:#e2e2e9;font-size:14px;
+}
+.settings>label:not(.preference-group){padding-top:2px}

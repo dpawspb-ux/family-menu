@@ -1,0 +1,1042 @@
+{
+  "source": "Official retailer public catalog pages (manual compilation), offline-shopping network price reference",
+  "loadedAt": "2026-11-30",
+  "stores": [
+    {
+      "id": "lenta",
+      "name": "Лента",
+      "city": "Санкт-Петербург",
+      "store_note": "Выборгское шоссе, 3, корп. 1; цены допустимо брать по сети."
+    }
+  ],
+  "products": [
+    {
+      "id": "lenta-001",
+      "name": "Молоко пастеризованное 2,5% 900 мл",
+      "brand": "Лента",
+      "pack_value": 900,
+      "pack_unit": "мл",
+      "category": "Молочные продукты",
+      "url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "source_url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/"
+    },
+    {
+      "id": "lenta-002",
+      "name": "Молоко пастеризованное 3,2% 1440 г",
+      "brand": "Домик в деревне",
+      "pack_value": 1440,
+      "pack_unit": "г",
+      "category": "Молочные продукты",
+      "url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "source_url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/"
+    },
+    {
+      "id": "lenta-003",
+      "name": "Сметана 15% 300 г",
+      "brand": "Лента",
+      "pack_value": 300,
+      "pack_unit": "г",
+      "category": "Молочные продукты",
+      "url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "source_url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/"
+    },
+    {
+      "id": "lenta-004",
+      "name": "Масло сливочное 82,5% 180 г",
+      "brand": "Лента",
+      "pack_value": 180,
+      "pack_unit": "г",
+      "category": "Молочные продукты",
+      "url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "source_url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/"
+    },
+    {
+      "id": "lenta-005",
+      "name": "Сливки ультрапастеризованные 10% 500 г",
+      "brand": "Лента",
+      "pack_value": 500,
+      "pack_unit": "г",
+      "category": "Молочные продукты",
+      "url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "source_url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/"
+    },
+    {
+      "id": "lenta-006",
+      "name": "Кефир 2,5% 930 г",
+      "brand": "Простоквашино",
+      "pack_value": 930,
+      "pack_unit": "г",
+      "category": "Молочные продукты",
+      "url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "source_url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/"
+    },
+    {
+      "id": "lenta-007",
+      "name": "Сыр NATURA Сливочный Легкий 30% 400 г",
+      "brand": "Natura",
+      "pack_value": 400,
+      "pack_unit": "г",
+      "category": "Молочные продукты",
+      "url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "source_url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/"
+    },
+    {
+      "id": "lenta-008",
+      "name": "Творожный десерт вишня-черешня 100 г",
+      "brand": "Чудо",
+      "pack_value": 100,
+      "pack_unit": "г",
+      "category": "Молочные продукты",
+      "url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "source_url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/"
+    },
+    {
+      "id": "lenta-009",
+      "name": "Молоко ультрапастеризованное 2,5% 925 мл",
+      "brand": "365 ДНЕЙ",
+      "pack_value": 925,
+      "pack_unit": "мл",
+      "category": "Молочные продукты",
+      "url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "source_url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/"
+    },
+    {
+      "id": "lenta-010",
+      "name": "Молоко ультрапастеризованное 3,2% 950 г",
+      "brand": "Северная Долина",
+      "pack_value": 950,
+      "pack_unit": "г",
+      "category": "Молочные продукты",
+      "url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "source_url": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/"
+    },
+    {
+      "id": "lenta-011",
+      "name": "Яйцо куриное С1 10 шт",
+      "brand": "Окское",
+      "pack_value": 10,
+      "pack_unit": "шт",
+      "category": "Яйца",
+      "url": "https://lenta.com/catalog/135/",
+      "source_url": "https://lenta.com/catalog/135/"
+    },
+    {
+      "id": "lenta-012",
+      "name": "Яйцо куриное СО 10 шт",
+      "brand": "Окское",
+      "pack_value": 10,
+      "pack_unit": "шт",
+      "category": "Яйца",
+      "url": "https://lenta.com/catalog/135/",
+      "source_url": "https://lenta.com/catalog/135/"
+    },
+    {
+      "id": "lenta-013",
+      "name": "Яйцо куриное С1 10 шт",
+      "brand": "365 ДНЕЙ",
+      "pack_value": 10,
+      "pack_unit": "шт",
+      "category": "Яйца",
+      "url": "https://lenta.com/catalog/135/",
+      "source_url": "https://lenta.com/catalog/135/"
+    },
+    {
+      "id": "lenta-014",
+      "name": "Яйцо куриное СО 10 шт",
+      "brand": "Атемарская ферма",
+      "pack_value": 10,
+      "pack_unit": "шт",
+      "category": "Яйца",
+      "url": "https://lenta.com/catalog/135/",
+      "source_url": "https://lenta.com/catalog/135/"
+    },
+    {
+      "id": "lenta-015",
+      "name": "Сосиски Клинские 410 г",
+      "brand": "Клинский",
+      "pack_value": 410,
+      "pack_unit": "г",
+      "category": "Сосиски и колбасы",
+      "url": "https://lenta.com/catalog/sosiski-211025133/",
+      "source_url": "https://lenta.com/catalog/sosiski-211025133/"
+    },
+    {
+      "id": "lenta-016",
+      "name": "Сосиски Клинские сливочные 410 г",
+      "brand": "Клинский",
+      "pack_value": 410,
+      "pack_unit": "г",
+      "category": "Сосиски и колбасы",
+      "url": "https://lenta.com/catalog/sosiski-211025133/",
+      "source_url": "https://lenta.com/catalog/sosiski-211025133/"
+    },
+    {
+      "id": "lenta-017",
+      "name": "Сосиски молочные Экстра 400 г",
+      "brand": "Черкизово Премиум",
+      "pack_value": 400,
+      "pack_unit": "г",
+      "category": "Сосиски и колбасы",
+      "url": "https://lenta.com/catalog/sosiski-211025133/",
+      "source_url": "https://lenta.com/catalog/sosiski-211025133/"
+    },
+    {
+      "id": "lenta-018",
+      "name": "Сосиски из филе куриной грудки 400 г",
+      "brand": "Лента Выбор экспертов",
+      "pack_value": 400,
+      "pack_unit": "г",
+      "category": "Сосиски и колбасы",
+      "url": "https://lenta.com/catalog/sosiski-211025133/",
+      "source_url": "https://lenta.com/catalog/sosiski-211025133/"
+    },
+    {
+      "id": "lenta-019",
+      "name": "Сосиски молочные 350 г",
+      "brand": "Окраина",
+      "pack_value": 350,
+      "pack_unit": "г",
+      "category": "Сосиски и колбасы",
+      "url": "https://lenta.com/catalog/sosiski-211025133/",
+      "source_url": "https://lenta.com/catalog/sosiski-211025133/"
+    },
+    {
+      "id": "lenta-020",
+      "name": "Сосиски детские с кроликом 330 г",
+      "brand": "МК Великолукский",
+      "pack_value": 330,
+      "pack_unit": "г",
+      "category": "Сосиски и колбасы",
+      "url": "https://lenta.com/catalog/sosiski-211025133/",
+      "source_url": "https://lenta.com/catalog/sosiski-211025133/"
+    },
+    {
+      "id": "lenta-021",
+      "name": "Наггетсы куриные классические 250 г",
+      "brand": "Мираторг",
+      "pack_value": 250,
+      "pack_unit": "г",
+      "category": "Заморозка / детское меню",
+      "url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "source_url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855"
+    },
+    {
+      "id": "lenta-022",
+      "name": "Наггетсы куриные с сыром 250 г",
+      "brand": "Мираторг",
+      "pack_value": 250,
+      "pack_unit": "г",
+      "category": "Заморозка / детское меню",
+      "url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "source_url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855"
+    },
+    {
+      "id": "lenta-023",
+      "name": "Наггетсы куриные хрустящие 250 г",
+      "brand": "Мираторг",
+      "pack_value": 250,
+      "pack_unit": "г",
+      "category": "Заморозка / детское меню",
+      "url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "source_url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855"
+    },
+    {
+      "id": "lenta-024",
+      "name": "Наггетсы классические 1 кг",
+      "brand": "Курочка Ряба",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Заморозка / детское меню",
+      "url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "source_url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855"
+    },
+    {
+      "id": "lenta-025",
+      "name": "Кордон блю с ветчиной и сыром 405 г",
+      "brand": "Мираторг",
+      "pack_value": 405,
+      "pack_unit": "г",
+      "category": "Заморозка / детское меню",
+      "url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "source_url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855"
+    },
+    {
+      "id": "lenta-026",
+      "name": "Биточки куриные с брокколи 340 г",
+      "brand": "Курчики",
+      "pack_value": 340,
+      "pack_unit": "г",
+      "category": "Заморозка / детское меню",
+      "url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "source_url": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855"
+    },
+    {
+      "id": "lenta-027",
+      "name": "Филе грудки куриное весовое",
+      "brand": "Первая Свежесть",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Мясо и птица",
+      "url": "https://lenta.com/catalog/myaso-i-ptica-204000136/",
+      "source_url": "https://lenta.com/catalog/myaso-i-ptica-204000136/"
+    },
+    {
+      "id": "lenta-028",
+      "name": "Филе грудки куриное весовое",
+      "brand": "Лента Fresh",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Мясо и птица",
+      "url": "https://lenta.com/catalog/myaso-i-ptica-204000136/",
+      "source_url": "https://lenta.com/catalog/myaso-i-ptica-204000136/"
+    },
+    {
+      "id": "lenta-029",
+      "name": "Карбонад свиной бескостный",
+      "brand": "Лента Fresh",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Мясо и птица",
+      "url": "https://lenta.com/catalog/myaso-i-ptica-204000136/",
+      "source_url": "https://lenta.com/catalog/myaso-i-ptica-204000136/"
+    },
+    {
+      "id": "lenta-030",
+      "name": "Тушка куриная весовая",
+      "brand": "Лента Fresh",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Мясо и птица",
+      "url": "https://lenta.com/catalog/myaso-i-ptica-204000136/",
+      "source_url": "https://lenta.com/catalog/myaso-i-ptica-204000136/"
+    },
+    {
+      "id": "lenta-031",
+      "name": "Фарш из индейки весовой",
+      "brand": "Лента Fresh",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Мясо и птица",
+      "url": "https://lenta.com/catalog/farsh-22288/",
+      "source_url": "https://lenta.com/catalog/farsh-22288/"
+    },
+    {
+      "id": "lenta-032",
+      "name": "Фарш из свинины Любительский",
+      "brand": "Лента Fresh",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Мясо и птица",
+      "url": "https://lenta.com/catalog/farsh-22288/",
+      "source_url": "https://lenta.com/catalog/farsh-22288/"
+    },
+    {
+      "id": "lenta-033",
+      "name": "Фарш из курицы Любительский",
+      "brand": "Лента Fresh",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Мясо и птица",
+      "url": "https://lenta.com/catalog/farsh-22288/",
+      "source_url": "https://lenta.com/catalog/farsh-22288/"
+    },
+    {
+      "id": "lenta-034",
+      "name": "Картофель весовой",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://lenta.com/catalog/kartofel-149/",
+      "source_url": "https://lenta.com/catalog/kartofel-149/"
+    },
+    {
+      "id": "lenta-035",
+      "name": "Картофель белый мытый весовой",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://lenta.com/catalog/kartofel-149/",
+      "source_url": "https://lenta.com/catalog/kartofel-149/"
+    },
+    {
+      "id": "lenta-036",
+      "name": "Картофель красный весовой",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://lenta.com/catalog/kartofel-149/",
+      "source_url": "https://lenta.com/catalog/kartofel-149/"
+    },
+    {
+      "id": "lenta-037",
+      "name": "Картофель для жарки Лента Fresh",
+      "brand": "Лента Fresh",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://lenta.com/catalog/kartofel-149/",
+      "source_url": "https://lenta.com/catalog/kartofel-149/"
+    },
+    {
+      "id": "lenta-038",
+      "name": "Морковь весовая",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/",
+      "source_url": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/"
+    },
+    {
+      "id": "lenta-039",
+      "name": "Лук репчатый весовой",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/",
+      "source_url": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/"
+    },
+    {
+      "id": "lenta-040",
+      "name": "Капуста белокочанная весовая",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/",
+      "source_url": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/"
+    },
+    {
+      "id": "lenta-041",
+      "name": "Бананы весовые",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/",
+      "source_url": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/"
+    },
+    {
+      "id": "lenta-042",
+      "name": "Морковь мытая весовая",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/",
+      "source_url": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/"
+    },
+    {
+      "id": "lenta-043",
+      "name": "Крупа гречневая 1 кг",
+      "brand": "365 ДНЕЙ",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Крупы и макароны",
+      "url": "https://lenta.com/catalog/grechka-28/",
+      "source_url": "https://lenta.com/catalog/grechka-28/"
+    },
+    {
+      "id": "lenta-044",
+      "name": "Крупа гречневая 900 г",
+      "brand": "Агро-Альянс Экстра Элитная",
+      "pack_value": 900,
+      "pack_unit": "г",
+      "category": "Крупы и макароны",
+      "url": "https://lenta.com/catalog/grechka-28/",
+      "source_url": "https://lenta.com/catalog/grechka-28/"
+    },
+    {
+      "id": "lenta-045",
+      "name": "Крупа гречневая 1 кг",
+      "brand": "Лента",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Крупы и макароны",
+      "url": "https://lenta.com/catalog/grechka-28/",
+      "source_url": "https://lenta.com/catalog/grechka-28/"
+    },
+    {
+      "id": "lenta-046",
+      "name": "Рис круглозерный 1 кг",
+      "brand": "Лента",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Крупы и макароны",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-047",
+      "name": "Рис НАЦИОНАЛЬ Здоровье 800 г",
+      "brand": "Националь",
+      "pack_value": 800,
+      "pack_unit": "г",
+      "category": "Крупы и макароны",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-048",
+      "name": "Макароны рожки 450 г",
+      "brand": "Лента",
+      "pack_value": 450,
+      "pack_unit": "г",
+      "category": "Крупы и макароны",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-049",
+      "name": "Макароны Fusilli 450 г",
+      "brand": "Barilla",
+      "pack_value": 450,
+      "pack_unit": "г",
+      "category": "Крупы и макароны",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-050",
+      "name": "Макароны Penne Rigate 450 г",
+      "brand": "Barilla",
+      "pack_value": 450,
+      "pack_unit": "г",
+      "category": "Крупы и макароны",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-051",
+      "name": "Овсяная каша с абрикосом 40 г",
+      "brand": "Лента",
+      "pack_value": 40,
+      "pack_unit": "г",
+      "category": "Крупы и макароны",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-052",
+      "name": "Банан фасованный весовой",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Бакалея и фрукты",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-053",
+      "name": "Томаты сливовидные 450 г",
+      "brand": "Фламенко",
+      "pack_value": 450,
+      "pack_unit": "г",
+      "category": "Бакалея и фрукты",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-054",
+      "name": "Сахар 1 кг",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Бакалея и фрукты",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-055",
+      "name": "Рис Краснодарский 900 г",
+      "brand": "Националь",
+      "pack_value": 900,
+      "pack_unit": "г",
+      "category": "Бакалея и фрукты",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-056",
+      "name": "Гречка ядрица 900 г",
+      "brand": "Мистраль",
+      "pack_value": 900,
+      "pack_unit": "г",
+      "category": "Бакалея и фрукты",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    },
+    {
+      "id": "lenta-057",
+      "name": "Макароны рожки 450 г",
+      "brand": "Шебекинские",
+      "pack_value": 450,
+      "pack_unit": "г",
+      "category": "Бакалея и фрукты",
+      "url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "source_url": "https://lenta.com/catalog/makarony-krupy-muka-204000025/"
+    }
+  ],
+  "prices": [
+    {
+      "product_id": "lenta-001",
+      "store_id": "lenta",
+      "price": 84.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-002",
+      "store_id": "lenta",
+      "price": 149.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-003",
+      "store_id": "lenta",
+      "price": 71.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-004",
+      "store_id": "lenta",
+      "price": 174.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-005",
+      "store_id": "lenta",
+      "price": 119.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-006",
+      "store_id": "lenta",
+      "price": 89.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-007",
+      "store_id": "lenta",
+      "price": 369.0,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-008",
+      "store_id": "lenta",
+      "price": 54.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-009",
+      "store_id": "lenta",
+      "price": 64.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-010",
+      "store_id": "lenta",
+      "price": 84.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/molochnye-produkty-i-syr-210001001/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-011",
+      "store_id": "lenta",
+      "price": 119.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/135/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-012",
+      "store_id": "lenta",
+      "price": 149.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/135/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-013",
+      "store_id": "lenta",
+      "price": 79.09,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/135/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-014",
+      "store_id": "lenta",
+      "price": 119.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/135/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-015",
+      "store_id": "lenta",
+      "price": 199.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/sosiski-211025133/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-016",
+      "store_id": "lenta",
+      "price": 209.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/sosiski-211025133/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-017",
+      "store_id": "lenta",
+      "price": 159.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/sosiski-211025133/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-018",
+      "store_id": "lenta",
+      "price": 193.0,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/sosiski-211025133/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-019",
+      "store_id": "lenta",
+      "price": 178.0,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/sosiski-211025133/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-020",
+      "store_id": "lenta",
+      "price": 299.0,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/sosiski-211025133/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-021",
+      "store_id": "lenta",
+      "price": 139.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-022",
+      "store_id": "lenta",
+      "price": 134.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-023",
+      "store_id": "lenta",
+      "price": 124.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-024",
+      "store_id": "lenta",
+      "price": 604.0,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-025",
+      "store_id": "lenta",
+      "price": 244.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-026",
+      "store_id": "lenta",
+      "price": 299.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/zamorozhennye-produkty-77/?filter.forma-vypuska-311=naggetsy-7810855",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-027",
+      "store_id": "lenta",
+      "price": 514.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/myaso-i-ptica-204000136/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-028",
+      "store_id": "lenta",
+      "price": 514.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/myaso-i-ptica-204000136/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-029",
+      "store_id": "lenta",
+      "price": 379.0,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/myaso-i-ptica-204000136/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-030",
+      "store_id": "lenta",
+      "price": 269.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/myaso-i-ptica-204000136/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-031",
+      "store_id": "lenta",
+      "price": 769.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/farsh-22288/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-032",
+      "store_id": "lenta",
+      "price": 319.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/farsh-22288/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-033",
+      "store_id": "lenta",
+      "price": 489.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/farsh-22288/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-034",
+      "store_id": "lenta",
+      "price": 40.69,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/kartofel-149/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-035",
+      "store_id": "lenta",
+      "price": 59.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/kartofel-149/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-036",
+      "store_id": "lenta",
+      "price": 49.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/kartofel-149/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-037",
+      "store_id": "lenta",
+      "price": 69.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/kartofel-149/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-038",
+      "store_id": "lenta",
+      "price": 29.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-039",
+      "store_id": "lenta",
+      "price": 45.19,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-040",
+      "store_id": "lenta",
+      "price": 32.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-041",
+      "store_id": "lenta",
+      "price": 140.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-042",
+      "store_id": "lenta",
+      "price": 83.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/ovoshchi-frukty-griby-25871/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-043",
+      "store_id": "lenta",
+      "price": 42.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/grechka-28/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-044",
+      "store_id": "lenta",
+      "price": 89.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/grechka-28/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-045",
+      "store_id": "lenta",
+      "price": 75.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/grechka-28/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-046",
+      "store_id": "lenta",
+      "price": 99.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-047",
+      "store_id": "lenta",
+      "price": 124.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-048",
+      "store_id": "lenta",
+      "price": 51.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-049",
+      "store_id": "lenta",
+      "price": 99.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-050",
+      "store_id": "lenta",
+      "price": 99.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-051",
+      "store_id": "lenta",
+      "price": 19.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-052",
+      "store_id": "lenta",
+      "price": 131.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-053",
+      "store_id": "lenta",
+      "price": 246.09,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-054",
+      "store_id": "lenta",
+      "price": 66.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-055",
+      "store_id": "lenta",
+      "price": 168.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-056",
+      "store_id": "lenta",
+      "price": 158.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "lenta-057",
+      "store_id": "lenta",
+      "price": 69.99,
+      "date": "2026-11-30",
+      "source": "https://lenta.com/catalog/makarony-krupy-muka-204000025/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    }
+  ]
+}

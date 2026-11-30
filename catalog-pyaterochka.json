@@ -1,0 +1,1078 @@
+{
+  "source": "Official retailer public catalog pages (manual compilation), offline-shopping network price reference",
+  "loadedAt": "2026-11-30",
+  "stores": [
+    {
+      "id": "pyaterochka",
+      "name": "Пятёрочка",
+      "city": "Санкт-Петербург",
+      "store_note": "Филиал на скриншоте пользователя; цены допустимо брать по сети."
+    }
+  ],
+  "products": [
+    {
+      "id": "pyaterochka-001",
+      "name": "Молоко пастеризованное 2,5% 900 мл",
+      "brand": "Станция Молочная",
+      "pack_value": 900,
+      "pack_unit": "мл",
+      "category": "Молочные продукты",
+      "url": "https://5ka.ru/catalog/moloko--251C51947/",
+      "source_url": "https://5ka.ru/catalog/moloko--251C51947/"
+    },
+    {
+      "id": "pyaterochka-002",
+      "name": "Молоко 3,3–6% 930 мл",
+      "brand": "Станция Молочная",
+      "pack_value": 930,
+      "pack_unit": "мл",
+      "category": "Молочные продукты",
+      "url": "https://5ka.ru/catalog/moloko--251C51947/",
+      "source_url": "https://5ka.ru/catalog/moloko--251C51947/"
+    },
+    {
+      "id": "pyaterochka-003",
+      "name": "Молоко ультрапастеризованное 3,2% 970 мл",
+      "brand": "Станция Молочная",
+      "pack_value": 970,
+      "pack_unit": "мл",
+      "category": "Молочные продукты",
+      "url": "https://5ka.ru/catalog/moloko--251C51947/",
+      "source_url": "https://5ka.ru/catalog/moloko--251C51947/"
+    },
+    {
+      "id": "pyaterochka-004",
+      "name": "Молоко ультрапастеризованное 2,5% 970 мл",
+      "brand": "Станция Молочная",
+      "pack_value": 970,
+      "pack_unit": "мл",
+      "category": "Молочные продукты",
+      "url": "https://5ka.ru/catalog/moloko--251C51947/",
+      "source_url": "https://5ka.ru/catalog/moloko--251C51947/"
+    },
+    {
+      "id": "pyaterochka-005",
+      "name": "Молоко ультрапастеризованное 3,5% 1 л",
+      "brand": "Parmalat",
+      "pack_value": 1000,
+      "pack_unit": "мл",
+      "category": "Молочные продукты",
+      "url": "https://5ka.ru/catalog/moloko--251C51947/",
+      "source_url": "https://5ka.ru/catalog/moloko--251C51947/"
+    },
+    {
+      "id": "pyaterochka-006",
+      "name": "Молоко ультрапастеризованное 3,2% 1 л",
+      "brand": "ЭкоНива",
+      "pack_value": 1000,
+      "pack_unit": "мл",
+      "category": "Молочные продукты",
+      "url": "https://5ka.ru/catalog/moloko--251C51947/",
+      "source_url": "https://5ka.ru/catalog/moloko--251C51947/"
+    },
+    {
+      "id": "pyaterochka-007",
+      "name": "Молоко пастеризованное 2,5% 1 л",
+      "brand": "ЭкоНива",
+      "pack_value": 1000,
+      "pack_unit": "мл",
+      "category": "Молочные продукты",
+      "url": "https://5ka.ru/catalog/moloko--251C51947/",
+      "source_url": "https://5ka.ru/catalog/moloko--251C51947/"
+    },
+    {
+      "id": "pyaterochka-008",
+      "name": "Молоко 2,5% 930 г",
+      "brand": "Искренне Ваш",
+      "pack_value": 930,
+      "pack_unit": "г",
+      "category": "Молочные продукты",
+      "url": "https://5ka.ru/catalog/moloko--251C51947/",
+      "source_url": "https://5ka.ru/catalog/moloko--251C51947/"
+    },
+    {
+      "id": "pyaterochka-009",
+      "name": "Молоко 1,5% 970 мл",
+      "brand": "Красная Цена",
+      "pack_value": 970,
+      "pack_unit": "мл",
+      "category": "Молочные продукты",
+      "url": "https://5ka.ru/catalog/moloko--251C51947/",
+      "source_url": "https://5ka.ru/catalog/moloko--251C51947/"
+    },
+    {
+      "id": "pyaterochka-010",
+      "name": "Творог 9% 300 г",
+      "brand": "Савушкин Хуторок",
+      "pack_value": 300,
+      "pack_unit": "г",
+      "category": "Творог",
+      "url": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "source_url": "https://5ka.ru/catalog/tvorog--251C51981/"
+    },
+    {
+      "id": "pyaterochka-011",
+      "name": "Творог 5% 200 г",
+      "brand": "Простоквашино",
+      "pack_value": 200,
+      "pack_unit": "г",
+      "category": "Творог",
+      "url": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "source_url": "https://5ka.ru/catalog/tvorog--251C51981/"
+    },
+    {
+      "id": "pyaterochka-012",
+      "name": "Творог 5% 180 г",
+      "brand": "Брест-Литовск",
+      "pack_value": 180,
+      "pack_unit": "г",
+      "category": "Творог",
+      "url": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "source_url": "https://5ka.ru/catalog/tvorog--251C51981/"
+    },
+    {
+      "id": "pyaterochka-013",
+      "name": "Творог 5% 200 г",
+      "brand": "Село Зеленое",
+      "pack_value": 200,
+      "pack_unit": "г",
+      "category": "Творог",
+      "url": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "source_url": "https://5ka.ru/catalog/tvorog--251C51981/"
+    },
+    {
+      "id": "pyaterochka-014",
+      "name": "Творог зерненый 5% 320 г",
+      "brand": "Простоквашино",
+      "pack_value": 320,
+      "pack_unit": "г",
+      "category": "Творог",
+      "url": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "source_url": "https://5ka.ru/catalog/tvorog--251C51981/"
+    },
+    {
+      "id": "pyaterochka-015",
+      "name": "Творог 9% 180 г",
+      "brand": "РостАгроЭкспорт",
+      "pack_value": 180,
+      "pack_unit": "г",
+      "category": "Творог",
+      "url": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "source_url": "https://5ka.ru/catalog/tvorog--251C51981/"
+    },
+    {
+      "id": "pyaterochka-016",
+      "name": "Яйцо куриное С1 10 шт",
+      "brand": "Окское",
+      "pack_value": 10,
+      "pack_unit": "шт",
+      "category": "Яйца",
+      "url": "https://5ka.ru/catalog/yaytsa--251C39006/",
+      "source_url": "https://5ka.ru/catalog/yaytsa--251C39006/"
+    },
+    {
+      "id": "pyaterochka-017",
+      "name": "Яйцо куриное СО 10 шт",
+      "brand": "Yaratelle",
+      "pack_value": 10,
+      "pack_unit": "шт",
+      "category": "Яйца",
+      "url": "https://5ka.ru/catalog/yaytsa--251C39006/",
+      "source_url": "https://5ka.ru/catalog/yaytsa--251C39006/"
+    },
+    {
+      "id": "pyaterochka-018",
+      "name": "Яйцо куриное С1 10 шт",
+      "brand": "Лето",
+      "pack_value": 10,
+      "pack_unit": "шт",
+      "category": "Яйца",
+      "url": "https://5ka.ru/catalog/yaytsa--251C39006/",
+      "source_url": "https://5ka.ru/catalog/yaytsa--251C39006/"
+    },
+    {
+      "id": "pyaterochka-019",
+      "name": "Яйцо куриное СО 10 шт",
+      "brand": "Роскар Экстра",
+      "pack_value": 10,
+      "pack_unit": "шт",
+      "category": "Яйца",
+      "url": "https://5ka.ru/catalog/yaytsa--251C39006/",
+      "source_url": "https://5ka.ru/catalog/yaytsa--251C39006/"
+    },
+    {
+      "id": "pyaterochka-020",
+      "name": "Яйцо куриное С0 10 шт",
+      "brand": "Село Зеленое",
+      "pack_value": 10,
+      "pack_unit": "шт",
+      "category": "Яйца",
+      "url": "https://5ka.ru/catalog/yaytsa--251C39006/",
+      "source_url": "https://5ka.ru/catalog/yaytsa--251C39006/"
+    },
+    {
+      "id": "pyaterochka-021",
+      "name": "Филе грудки куриное охлажденное",
+      "brand": "Первая Свежесть",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Курица",
+      "url": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "source_url": "https://5ka.ru/catalog/kuritsa--251C52253/"
+    },
+    {
+      "id": "pyaterochka-022",
+      "name": "Филе бедра куриное охлажденное 750 г",
+      "brand": "Троекурово",
+      "pack_value": 750,
+      "pack_unit": "г",
+      "category": "Курица",
+      "url": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "source_url": "https://5ka.ru/catalog/kuritsa--251C52253/"
+    },
+    {
+      "id": "pyaterochka-023",
+      "name": "Голень куриная охлажденная 900 г",
+      "brand": "Троекурово",
+      "pack_value": 900,
+      "pack_unit": "г",
+      "category": "Курица",
+      "url": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "source_url": "https://5ka.ru/catalog/kuritsa--251C52253/"
+    },
+    {
+      "id": "pyaterochka-024",
+      "name": "Тушка цыпленка охлажденная",
+      "brand": "Петелинка",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Курица",
+      "url": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "source_url": "https://5ka.ru/catalog/kuritsa--251C52253/"
+    },
+    {
+      "id": "pyaterochka-025",
+      "name": "Минтай филе без кожи замороженное 600 г",
+      "brand": "Fish House",
+      "pack_value": 600,
+      "pack_unit": "г",
+      "category": "Рыба",
+      "url": "https://5ka.ru/catalog/ryba--251C13077/",
+      "source_url": "https://5ka.ru/catalog/ryba--251C13077/"
+    },
+    {
+      "id": "pyaterochka-026",
+      "name": "Минтай филе замороженное 750 г",
+      "brand": "Borealis",
+      "pack_value": 750,
+      "pack_unit": "г",
+      "category": "Рыба",
+      "url": "https://5ka.ru/catalog/ryba--251C13077/",
+      "source_url": "https://5ka.ru/catalog/ryba--251C13077/"
+    },
+    {
+      "id": "pyaterochka-027",
+      "name": "Треска филе без кожи 400 г",
+      "brand": "Borealis",
+      "pack_value": 400,
+      "pack_unit": "г",
+      "category": "Рыба",
+      "url": "https://5ka.ru/catalog/ryba--251C13077/",
+      "source_url": "https://5ka.ru/catalog/ryba--251C13077/"
+    },
+    {
+      "id": "pyaterochka-028",
+      "name": "Медальоны из филе хека 400 г",
+      "brand": "Fish House",
+      "pack_value": 400,
+      "pack_unit": "г",
+      "category": "Рыба",
+      "url": "https://5ka.ru/catalog/ryba--251C13077/",
+      "source_url": "https://5ka.ru/catalog/ryba--251C13077/"
+    },
+    {
+      "id": "pyaterochka-029",
+      "name": "Тунец филе замороженное 500 г",
+      "brand": "Вкус Арт",
+      "pack_value": 500,
+      "pack_unit": "г",
+      "category": "Рыба",
+      "url": "https://5ka.ru/catalog/ryba--251C13077/",
+      "source_url": "https://5ka.ru/catalog/ryba--251C13077/"
+    },
+    {
+      "id": "pyaterochka-030",
+      "name": "Рис для плова 800 г",
+      "brand": "Global Village",
+      "pack_value": 800,
+      "pack_unit": "г",
+      "category": "Рис и крупы",
+      "url": "https://5ka.ru/catalog/ris--251C53129/",
+      "source_url": "https://5ka.ru/catalog/ris--251C53129/"
+    },
+    {
+      "id": "pyaterochka-031",
+      "name": "Рис длиннозерный 5×80 г",
+      "brand": "Селяночка",
+      "pack_value": 400,
+      "pack_unit": "г",
+      "category": "Рис и крупы",
+      "url": "https://5ka.ru/catalog/ris--251C53129/",
+      "source_url": "https://5ka.ru/catalog/ris--251C53129/"
+    },
+    {
+      "id": "pyaterochka-032",
+      "name": "Рис круглозерный 5×80 г",
+      "brand": "Селяночка",
+      "pack_value": 400,
+      "pack_unit": "г",
+      "category": "Рис и крупы",
+      "url": "https://5ka.ru/catalog/ris--251C53129/",
+      "source_url": "https://5ka.ru/catalog/ris--251C53129/"
+    },
+    {
+      "id": "pyaterochka-033",
+      "name": "Рис пропаренный 900 г",
+      "brand": "Агро-Альянс Gold",
+      "pack_value": 900,
+      "pack_unit": "г",
+      "category": "Рис и крупы",
+      "url": "https://5ka.ru/catalog/ris--251C53129/",
+      "source_url": "https://5ka.ru/catalog/ris--251C53129/"
+    },
+    {
+      "id": "pyaterochka-034",
+      "name": "Рис длиннозерный пропаренный 900 г",
+      "brand": "Мистраль Янтарь",
+      "pack_value": 900,
+      "pack_unit": "г",
+      "category": "Рис и крупы",
+      "url": "https://5ka.ru/catalog/ris--251C53129/",
+      "source_url": "https://5ka.ru/catalog/ris--251C53129/"
+    },
+    {
+      "id": "pyaterochka-035",
+      "name": "Сыр Российский 45% весовой",
+      "brand": "Красная Цена",
+      "pack_value": 100,
+      "pack_unit": "г",
+      "category": "Сыр",
+      "url": "https://5ka.ru/catalog/syr--251C70912/",
+      "source_url": "https://5ka.ru/catalog/syr--251C70912/"
+    },
+    {
+      "id": "pyaterochka-036",
+      "name": "Сыр Голландский тертый 200 г",
+      "brand": "LiebenDorf",
+      "pack_value": 200,
+      "pack_unit": "г",
+      "category": "Сыр",
+      "url": "https://5ka.ru/catalog/syr--251C70912/",
+      "source_url": "https://5ka.ru/catalog/syr--251C70912/"
+    },
+    {
+      "id": "pyaterochka-037",
+      "name": "Сыр полутвердый 200 г",
+      "brand": "Natura Сливочный",
+      "pack_value": 200,
+      "pack_unit": "г",
+      "category": "Сыр",
+      "url": "https://5ka.ru/catalog/syr--251C70912/",
+      "source_url": "https://5ka.ru/catalog/syr--251C70912/"
+    },
+    {
+      "id": "pyaterochka-038",
+      "name": "Сыр Моцарелла 220 г",
+      "brand": "Galbani",
+      "pack_value": 220,
+      "pack_unit": "г",
+      "category": "Сыр",
+      "url": "https://5ka.ru/catalog/syr--251C70912/",
+      "source_url": "https://5ka.ru/catalog/syr--251C70912/"
+    },
+    {
+      "id": "pyaterochka-039",
+      "name": "Сыр плавленый сливочный 200 г",
+      "brand": "Viola",
+      "pack_value": 200,
+      "pack_unit": "г",
+      "category": "Сыр",
+      "url": "https://5ka.ru/catalog/syr--251C70912/",
+      "source_url": "https://5ka.ru/catalog/syr--251C70912/"
+    },
+    {
+      "id": "pyaterochka-040",
+      "name": "Сыр плавленый сливочный 400 г",
+      "brand": "Hochland",
+      "pack_value": 400,
+      "pack_unit": "г",
+      "category": "Сыр",
+      "url": "https://5ka.ru/catalog/syr--251C70912/",
+      "source_url": "https://5ka.ru/catalog/syr--251C70912/"
+    },
+    {
+      "id": "pyaterochka-041",
+      "name": "Макароны рожки 450 г",
+      "brand": "Лента",
+      "pack_value": 450,
+      "pack_unit": "г",
+      "category": "Макароны",
+      "url": "https://5ka.ru/catalog/makarony--251C53127/",
+      "source_url": "https://5ka.ru/catalog/makarony--251C53127/"
+    },
+    {
+      "id": "pyaterochka-042",
+      "name": "Макароны Penne Rigate 450 г",
+      "brand": "Barilla",
+      "pack_value": 450,
+      "pack_unit": "г",
+      "category": "Макароны",
+      "url": "https://5ka.ru/catalog/makarony--251C53127/",
+      "source_url": "https://5ka.ru/catalog/makarony--251C53127/"
+    },
+    {
+      "id": "pyaterochka-043",
+      "name": "Макароны рожок 450 г",
+      "brand": "Шебекинские",
+      "pack_value": 450,
+      "pack_unit": "г",
+      "category": "Макароны",
+      "url": "https://5ka.ru/catalog/makarony--251C53127/",
+      "source_url": "https://5ka.ru/catalog/makarony--251C53127/"
+    },
+    {
+      "id": "pyaterochka-044",
+      "name": "Макароны Феттуччине 500 г",
+      "brand": "Barilla",
+      "pack_value": 500,
+      "pack_unit": "г",
+      "category": "Макароны",
+      "url": "https://5ka.ru/catalog/makarony--251C53127/",
+      "source_url": "https://5ka.ru/catalog/makarony--251C53127/"
+    },
+    {
+      "id": "pyaterochka-045",
+      "name": "Хлеб Даниловский зерновой 300 г",
+      "brand": "Коломенское",
+      "pack_value": 300,
+      "pack_unit": "г",
+      "category": "Хлеб",
+      "url": "https://5ka.ru/catalog/khleb-i-vypechka--251C39794/",
+      "source_url": "https://5ka.ru/catalog/khleb-i-vypechka--251C39794/"
+    },
+    {
+      "id": "pyaterochka-046",
+      "name": "Хлебцы зерновые 260 г",
+      "brand": "Коломенское",
+      "pack_value": 260,
+      "pack_unit": "г",
+      "category": "Хлеб",
+      "url": "https://5ka.ru/catalog/khleb-i-vypechka--251C39794/",
+      "source_url": "https://5ka.ru/catalog/khleb-i-vypechka--251C39794/"
+    },
+    {
+      "id": "pyaterochka-047",
+      "name": "Лаваш армянский 360 г",
+      "brand": "Коломенское",
+      "pack_value": 360,
+      "pack_unit": "г",
+      "category": "Хлеб",
+      "url": "https://5ka.ru/catalog/khleb-i-vypechka--251C39794/",
+      "source_url": "https://5ka.ru/catalog/khleb-i-vypechka--251C39794/"
+    },
+    {
+      "id": "pyaterochka-048",
+      "name": "Картофель мытый 2,5 кг",
+      "brand": "",
+      "pack_value": 2500,
+      "pack_unit": "г",
+      "category": "Овощи",
+      "url": "https://5ka.ru/catalog/kartofel--251C39005/",
+      "source_url": "https://5ka.ru/catalog/kartofel--251C39005/"
+    },
+    {
+      "id": "pyaterochka-049",
+      "name": "Картофель отечественный весовой",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи",
+      "url": "https://5ka.ru/catalog/kartofel--251C39005/",
+      "source_url": "https://5ka.ru/catalog/kartofel--251C39005/"
+    },
+    {
+      "id": "pyaterochka-050",
+      "name": "Картофель красный мытый весовой",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи",
+      "url": "https://5ka.ru/catalog/kartofel--251C39005/",
+      "source_url": "https://5ka.ru/catalog/kartofel--251C39005/"
+    },
+    {
+      "id": "pyaterochka-051",
+      "name": "Картофель фасованный для варки 3 кг",
+      "brand": "",
+      "pack_value": 3000,
+      "pack_unit": "г",
+      "category": "Овощи",
+      "url": "https://5ka.ru/catalog/kartofel--251C39005/",
+      "source_url": "https://5ka.ru/catalog/kartofel--251C39005/"
+    },
+    {
+      "id": "pyaterochka-052",
+      "name": "Шампиньоны 400 г",
+      "brand": "Global Village",
+      "pack_value": 400,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://5ka.ru/catalog/ovoshchi--251C70921/",
+      "source_url": "https://5ka.ru/catalog/ovoshchi--251C70921/"
+    },
+    {
+      "id": "pyaterochka-053",
+      "name": "Огурцы короткоплодные 450 г",
+      "brand": "",
+      "pack_value": 450,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://5ka.ru/catalog/ovoshchi--251C70921/",
+      "source_url": "https://5ka.ru/catalog/ovoshchi--251C70921/"
+    },
+    {
+      "id": "pyaterochka-054",
+      "name": "Томаты черри 250 г",
+      "brand": "Фламенко",
+      "pack_value": 250,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "source_url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/"
+    },
+    {
+      "id": "pyaterochka-055",
+      "name": "Морковь резаная 200 г",
+      "brand": "Сочная",
+      "pack_value": 200,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "source_url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/"
+    },
+    {
+      "id": "pyaterochka-056",
+      "name": "Капуста белокочанная резаная 200 г",
+      "brand": "Белая Дача",
+      "pack_value": 200,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "source_url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/"
+    },
+    {
+      "id": "pyaterochka-057",
+      "name": "Яблоки красные весовые",
+      "brand": "Global Village",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "source_url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/"
+    },
+    {
+      "id": "pyaterochka-058",
+      "name": "Апельсины фасованные",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "source_url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/"
+    },
+    {
+      "id": "pyaterochka-059",
+      "name": "Бананы",
+      "brand": "",
+      "pack_value": 1000,
+      "pack_unit": "г",
+      "category": "Овощи и фрукты",
+      "url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "source_url": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/"
+    }
+  ],
+  "prices": [
+    {
+      "product_id": "pyaterochka-001",
+      "store_id": "pyaterochka",
+      "price": 79.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/moloko--251C51947/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-002",
+      "store_id": "pyaterochka",
+      "price": 84.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/moloko--251C51947/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-003",
+      "store_id": "pyaterochka",
+      "price": 95.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/moloko--251C51947/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-004",
+      "store_id": "pyaterochka",
+      "price": 82.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/moloko--251C51947/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-005",
+      "store_id": "pyaterochka",
+      "price": 129.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/moloko--251C51947/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-006",
+      "store_id": "pyaterochka",
+      "price": 119.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/moloko--251C51947/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-007",
+      "store_id": "pyaterochka",
+      "price": 99.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/moloko--251C51947/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-008",
+      "store_id": "pyaterochka",
+      "price": 84.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/moloko--251C51947/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-009",
+      "store_id": "pyaterochka",
+      "price": 64.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/moloko--251C51947/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-010",
+      "store_id": "pyaterochka",
+      "price": 169.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-011",
+      "store_id": "pyaterochka",
+      "price": 124.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-012",
+      "store_id": "pyaterochka",
+      "price": 92.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-013",
+      "store_id": "pyaterochka",
+      "price": 104.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-014",
+      "store_id": "pyaterochka",
+      "price": 174.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-015",
+      "store_id": "pyaterochka",
+      "price": 99.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-016",
+      "store_id": "pyaterochka",
+      "price": 119.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/yaytsa--251C39006/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-017",
+      "store_id": "pyaterochka",
+      "price": 129.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/yaytsa--251C39006/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-018",
+      "store_id": "pyaterochka",
+      "price": 118.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/yaytsa--251C39006/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-019",
+      "store_id": "pyaterochka",
+      "price": 146.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/yaytsa--251C39006/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-020",
+      "store_id": "pyaterochka",
+      "price": 129.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/yaytsa--251C39006/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-021",
+      "store_id": "pyaterochka",
+      "price": 592.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-022",
+      "store_id": "pyaterochka",
+      "price": 399.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-023",
+      "store_id": "pyaterochka",
+      "price": 374.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-024",
+      "store_id": "pyaterochka",
+      "price": 289.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-025",
+      "store_id": "pyaterochka",
+      "price": 367.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ryba--251C13077/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-026",
+      "store_id": "pyaterochka",
+      "price": 799.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ryba--251C13077/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-027",
+      "store_id": "pyaterochka",
+      "price": 1129.0,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ryba--251C13077/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-028",
+      "store_id": "pyaterochka",
+      "price": 454.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ryba--251C13077/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-029",
+      "store_id": "pyaterochka",
+      "price": 649.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ryba--251C13077/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-030",
+      "store_id": "pyaterochka",
+      "price": 94.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ris--251C53129/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-031",
+      "store_id": "pyaterochka",
+      "price": 99.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ris--251C53129/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-032",
+      "store_id": "pyaterochka",
+      "price": 69.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ris--251C53129/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-033",
+      "store_id": "pyaterochka",
+      "price": 144.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ris--251C53129/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-034",
+      "store_id": "pyaterochka",
+      "price": 164.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ris--251C53129/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-035",
+      "store_id": "pyaterochka",
+      "price": 69.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/syr--251C70912/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-036",
+      "store_id": "pyaterochka",
+      "price": 169.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/syr--251C70912/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-037",
+      "store_id": "pyaterochka",
+      "price": 229.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/syr--251C70912/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-038",
+      "store_id": "pyaterochka",
+      "price": 159.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/syr--251C70912/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-039",
+      "store_id": "pyaterochka",
+      "price": 169.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/syr--251C70912/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-040",
+      "store_id": "pyaterochka",
+      "price": 309.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/syr--251C70912/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-041",
+      "store_id": "pyaterochka",
+      "price": 51.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/makarony--251C53127/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-042",
+      "store_id": "pyaterochka",
+      "price": 99.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/makarony--251C53127/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-043",
+      "store_id": "pyaterochka",
+      "price": 69.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/makarony--251C53127/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-044",
+      "store_id": "pyaterochka",
+      "price": 498.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/makarony--251C53127/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-045",
+      "store_id": "pyaterochka",
+      "price": 72.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/khleb-i-vypechka--251C39794/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-046",
+      "store_id": "pyaterochka",
+      "price": 89.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/khleb-i-vypechka--251C39794/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-047",
+      "store_id": "pyaterochka",
+      "price": 69.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/khleb-i-vypechka--251C39794/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-048",
+      "store_id": "pyaterochka",
+      "price": 219.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/kartofel--251C39005/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-049",
+      "store_id": "pyaterochka",
+      "price": 59.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/kartofel--251C39005/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-050",
+      "store_id": "pyaterochka",
+      "price": 79.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/kartofel--251C39005/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-051",
+      "store_id": "pyaterochka",
+      "price": 299.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/kartofel--251C39005/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-052",
+      "store_id": "pyaterochka",
+      "price": 149.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ovoshchi--251C70921/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-053",
+      "store_id": "pyaterochka",
+      "price": 149.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ovoshchi--251C70921/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-054",
+      "store_id": "pyaterochka",
+      "price": 228.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-055",
+      "store_id": "pyaterochka",
+      "price": 89.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-056",
+      "store_id": "pyaterochka",
+      "price": 89.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-057",
+      "store_id": "pyaterochka",
+      "price": 79.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-058",
+      "store_id": "pyaterochka",
+      "price": 139.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    },
+    {
+      "product_id": "pyaterochka-059",
+      "store_id": "pyaterochka",
+      "price": 139.99,
+      "date": "2026-11-30",
+      "source": "https://5ka.ru/catalog/ovoshchi-frukty--251C70951/",
+      "price_note": "Справочная цена из каталога сети; цена с картой лояльности, если на странице отмечена. В магазине может отличаться."
+    }
+  ]
+}

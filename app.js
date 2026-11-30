@@ -1,7 +1,7 @@
 const $=id=>document.getElementById(id);
 const options={cuisines:['Домашняя кухня','Итальянская','Азиатская','Средиземноморская','Мексиканская','Рыбные блюда'],flavors:['Нежный','Сливочный','Сырный','Пряный','Острый','Кисло-сладкий'],methods:['В духовке','На сковороде','В мультиварке','На пару','Без жарки','Быстрые блюда'],excluded:['Баклажаны','Кинза','Грибы','Оливки','Лук','Чеснок','Рыба','Морепродукты','Свинина','Орехи'],restrictions:['Нет ограничений','Без лактозы','Без глютена','Без орехов','Без яиц']};
-const defaultSettings={days:7,budget:7000,time:30,novelty:'balanced',cuisines:['Домашняя кухня','Итальянская','Рыбные блюда'],flavors:['Нежный','Сливочный','Сырный'],methods:['В духовке','На сковороде'],excluded:['Баклажаны','Кинза'],restrictions:['Нет ограничений'],customExcluded:[],pantry:[]};
-let settings={...structuredClone(defaultSettings),...load('fm-settings',defaultSettings)};settings.pantry=settings.pantry||[];settings.customExcluded=settings.customExcluded||[];let menu=load('fm-menu',[]), checked=load('fm-checked',[]);
+const defaultSettings={store:'pyaterochka',days:7,budget:7000,time:30,novelty:'balanced',adults:2,children:1,childAge:8,childMenu:true,cuisines:['Домашняя кухня','Итальянская','Рыбные блюда'],flavors:['Нежный','Сливочный','Сырный'],methods:['В духовке','На сковороде'],excluded:['Баклажаны','Кинза'],restrictions:['Нет ограничений'],customExcluded:[],pantry:[],leftovers:true};
+let settings={...structuredClone(defaultSettings),...load('fm-settings',defaultSettings)};settings.adults=settings.adults??2;settings.children=settings.children??1;settings.childAge=settings.childAge??8;settings.childMenu=settings.childMenu!==false;settings.store=settings.store||'pyaterochka';settings.pantry=settings.pantry||[];settings.customExcluded=settings.customExcluded||[];settings.leftovers=settings.leftovers!==false;let menu=load('fm-menu',[]), checked=load('fm-checked',[]);
 const recipes=[
 {id:1,name:'Сырники со сметаной и ягодами',type:'Завтрак',time:20,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'На сковороде',cost:230,ingredients:[['Творог',400,'г'],['Яйцо',1,'шт'],['Мука',50,'г'],['Сметана',100,'г'],['Ягоды',100,'г']] ,steps:['Разомните творог и смешайте с яйцом и мукой.','Сформируйте сырники и обжарьте до золотистой корочки.','Подавайте со сметаной и ягодами.']},
 {id:2,name:'Овсяная каша с яблоком',type:'Завтрак',time:12,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'Быстрые блюда',cost:100,ingredients:[['Овсяные хлопья',150,'г'],['Молоко',400,'мл'],['Яблоко',1,'шт'],['Мёд',15,'г']],steps:['Залейте хлопья молоком и варите 5–7 минут.','Добавьте нарезанное яблоко и мёд.']},
@@ -16,12 +16,29 @@ const recipes=[
 {id:11,name:'Лосось с овощами',type:'Ужин',time:30,cuisine:'Средиземноморская',flavors:['Нежный'],method:'В духовке',cost:750,ingredients:[['Филе лосося',450,'г'],['Кабачок',1,'шт'],['Помидор',2,'шт'],['Лимон',1,'шт']],steps:['Нарежьте овощи и выложите рядом с рыбой.','Добавьте лимон и запекайте 20 минут при 190 °C.']},
 {id:12,name:'Тёплый салат с курицей и овощами',type:'Обед',time:20,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'На сковороде',cost:340,ingredients:[['Куриное филе',350,'г'],['Салатные листья',120,'г'],['Помидор',2,'шт'],['Огурец',1,'шт'],['Йогурт натуральный',100,'г']],steps:['Обжарьте курицу до готовности.','Нарежьте овощи, смешайте с листьями и курицей.','Заправьте йогуртом.']},
 {id:13,name:'Паста в сливочно-сырном соусе',type:'Обед',time:20,cuisine:'Итальянская',flavors:['Сливочный','Сырный'],method:'На сковороде',cost:350,ingredients:[['Паста',300,'г'],['Сливки',200,'мл'],['Сыр',120,'г'],['Шпинат',100,'г']],steps:['Отварите пасту.','Прогрейте сливки, сыр и шпинат.','Смешайте с пастой.']},
-{id:14,name:'Творожный десерт с бананом',type:'Завтрак',time:8,cuisine:'Домашняя кухня',flavors:['Нежный','Сладковатый'],method:'Без жарки',cost:180,ingredients:[['Творог',350,'г'],['Банан',2,'шт'],['Йогурт натуральный',100,'г']],steps:['Разомните банан.','Смешайте с творогом и йогуртом.']}
+{id:14,name:'Творожный десерт с бананом',type:'Завтрак',time:8,cuisine:'Домашняя кухня',flavors:['Нежный','Сладковатый'],method:'Без жарки',cost:180,ingredients:[['Творог',350,'г'],['Банан',2,'шт'],['Йогурт натуральный',100,'г']],steps:['Разомните банан.','Смешайте с творогом и йогуртом.']},
+{id:15,name:'Домашний куриный бульон с мясом и овощами',type:'Ужин',time:30,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'На плите',cost:430,leftoverKey:'chicken-broth',leftoverTitle:'Часть бульона и курицы оставить на завтра',ingredients:[['Курица на кости',700,'г'],['Морковь',2,'шт'],['Лук',1,'шт'],['Вода',1800,'мл'],['Картофель',300,'г'],['Зелень',20,'г']],steps:['Залейте курицу водой, доведите до кипения и снимите пену.','Добавьте морковь и лук, варите до мягкости курицы.','Добавьте картофель и доведите до готовности.','На ужин подайте часть бульона с мясом и овощами. Остудите и уберите в холодильник оставшийся бульон и мясо для завтрашнего супа.']},
+{id:16,name:'Суп на вчерашнем курином бульоне с вермишелью',type:'Обед',time:20,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'На плите',cost:95,usesLeftover:'chicken-broth',leftoverTitle:'Используем бульон и мясо, приготовленные вчера',ingredients:[['Вермишель',80,'г'],['Картофель',200,'г'],['Зелень',15,'г']],steps:['Достаньте охлаждённый бульон и мясо из холодильника.','Доведите бульон до кипения, добавьте картофель и варите до мягкости.','Добавьте вермишель и мясо, прогрейте до полной готовности. Посыпьте зеленью.']},
+{id:17,name:'Курица с овощами для ужина и завтрашнего обеда',type:'Ужин',time:45,cuisine:'Домашняя кухня',flavors:['Нежный','Пряный'],method:'В духовке',cost:570,leftoverKey:'roast-chicken',leftoverTitle:'Запечь курицу с запасом на завтрашний обед',ingredients:[['Куриное филе',850,'г'],['Картофель',600,'г'],['Морковь',2,'шт'],['Йогурт натуральный',120,'г']],steps:['Нарежьте курицу и овощи, смешайте с йогуртом и специями.','Запекайте при 190 °C до полной готовности.','Подайте часть на ужин. Остальную готовую курицу быстро охладите, уберите в холодильник и используйте завтра в тёплом салате.']},
+{id:18,name:'Тёплый салат с курицей, оставшейся со вчера',type:'Обед',time:15,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'На сковороде',cost:145,usesLeftover:'roast-chicken',leftoverTitle:'Используем готовую курицу со вчерашнего ужина',ingredients:[['Салатные листья',120,'г'],['Помидор',2,'шт'],['Огурец',1,'шт'],['Йогурт натуральный',100,'г']],steps:['Нарежьте готовую курицу, оставшуюся со вчера. При необходимости прогрейте до горячего состояния.','Нарежьте овощи и листья салата.','Смешайте с курицей и заправьте йогуртом.']},
+{id:101,name:'Детские сырники',type:'Завтрак',time:15,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'На сковороде',cost:85,childOnly:true,ingredients:[['Творог',120,'г'],['Яйцо',0.5,'шт'],['Мука',15,'г']],steps:['Смешайте творог, яйцо и муку.','Сформируйте небольшие сырники и приготовьте до полной готовности.']},
+{id:102,name:'Овсяная каша с бананом',type:'Завтрак',time:10,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'Быстрые блюда',cost:55,childOnly:true,ingredients:[['Овсяные хлопья',35,'г'],['Молоко',150,'мл'],['Банан',0.5,'шт']],steps:['Сварите овсяные хлопья на молоке.','Добавьте мягкий банан.']},
+{id:103,name:'Макароны с сыром',type:'Обед',time:15,cuisine:'Домашняя кухня',flavors:['Сырный','Нежный'],method:'На плите',cost:90,childOnly:true,ingredients:[['Паста',70,'г'],['Сыр',25,'г'],['Молоко',30,'мл']],steps:['Отварите макароны.','Добавьте немного молока и тёртый сыр, перемешайте.']},
+{id:104,name:'Домашние куриные наггетсы с картофельным пюре',type:'Обед',time:30,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'В духовке',cost:160,childOnly:true,ingredients:[['Куриное филе',100,'г'],['Яйцо',0.25,'шт'],['Панировочные сухари',15,'г'],['Картофель',150,'г'],['Молоко',30,'мл']],steps:['Нарежьте курицу кусочками, слегка обмакните в яйцо и сухари.','Запеките до полной готовности.','Отварите картофель и приготовьте пюре.']},
+{id:105,name:'Куриная котлета с рисом',type:'Ужин',time:30,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'На сковороде',cost:145,childOnly:true,ingredients:[['Куриное филе',100,'г'],['Рис',45,'г'],['Яйцо',0.25,'шт']],steps:['Измельчите курицу, добавьте немного яйца и сформируйте котлету.','Приготовьте до полной готовности, подайте с рисом.']},
+{id:106,name:'Сосиска с гречкой и огурцом',type:'Ужин',time:15,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'Быстрые блюда',cost:95,childOnly:true,ingredients:[['Сосиски',1,'шт'],['Гречка',45,'г'],['Огурец',0.5,'шт']],steps:['Сварите гречку.','Приготовьте сосиску согласно упаковке.','Подавайте с огурцом.']},
+{id:107,name:'Запечённая курица с картофелем',type:'Ужин',time:30,cuisine:'Домашняя кухня',flavors:['Нежный'],method:'В духовке',cost:150,childOnly:true,ingredients:[['Куриное филе',100,'г'],['Картофель',180,'г'],['Йогурт натуральный',20,'г']],steps:['Нарежьте курицу и картофель.','Добавьте немного йогурта и запеките до полной готовности.']}
+
 ];
 function load(k,f){try{return JSON.parse(localStorage.getItem(k))??structuredClone(f)}catch{return structuredClone(f)}}function save(){localStorage.setItem('fm-settings',JSON.stringify(settings));localStorage.setItem('fm-menu',JSON.stringify(menu));localStorage.setItem('fm-checked',JSON.stringify(checked))}
 function renderChips(id,key){const el=$(id);el.innerHTML='';options[key].forEach(v=>{let b=document.createElement('button');b.className='chip '+(settings[key].includes(v)?'active':'');b.textContent=v;b.type='button';b.onclick=()=>{settings[key]=settings[key].includes(v)?settings[key].filter(x=>x!==v):[...settings[key],v];if(key==='restrictions'&&v==='Нет ограничений'&&settings[key].includes(v))settings[key]=[v];if(key==='restrictions'&&v!=='Нет ограничений')settings[key]=settings[key].filter(x=>x!=='Нет ограничений');save();renderChips(id,key)};el.append(b)})}
 function renderAllChips(){renderChips('cuisines','cuisines');renderChips('flavors','flavors');renderChips('methods','methods');renderChips('excluded','excluded');renderChips('restrictions','restrictions');settings.customExcluded.forEach(v=>{let b=document.createElement('button');b.className='chip active';b.textContent='× '+v;b.onclick=()=>{settings.customExcluded=settings.customExcluded.filter(x=>x!==v);save();renderAllChips()};$('excluded').append(b)})}
-['days','budget','time','novelty'].forEach(id=>{$(id).value=settings[id];$(id).addEventListener('change',()=>{settings[id]=id==='novelty'?$(id).value:Number($(id).value);save()})});
+['days','budget','time','novelty','store'].forEach(id=>{$(id).value=settings[id];$(id).addEventListener('change',()=>{settings[id]=(id==='novelty'||id==='store')?$(id).value:Number($(id).value);save()})});
+['adults','children','childAge'].forEach(id=>{if($(id)){$(id).value=settings[id]??(id==='adults'?2:id==='children'?0:8);$(id).addEventListener('change',()=>{settings[id]=Number($(id).value);if(id==='children')$('childAgeWrap').style.display=settings.children>0?'':'none';save();if(menu.length)makeMenu()})}});
+if($('childMenu')){$('childMenu').checked=settings.childMenu!==false;$('childMenu').addEventListener('change',()=>{settings.childMenu=$('childMenu').checked;save();if(menu.length)makeMenu()})}
+if($('childAgeWrap'))$('childAgeWrap').style.display=Number(settings.children)>0?'':'none';
+
+$('leftovers').checked=settings.leftovers;$('leftovers').addEventListener('change',()=>{settings.leftovers=$('leftovers').checked;save()});
 $('pantry').value=(settings.pantry||[]).join(', ');
 $('pantry').addEventListener('change',()=>{settings.pantry=$('pantry').value.split(',').map(x=>x.trim()).filter(Boolean);save();renderShopping()});
 $('addIngredient').onclick=()=>{let v=$('customIngredient').value.trim();if(v&&!settings.customExcluded.includes(v)){settings.customExcluded.push(v);$('customIngredient').value='';save();renderAllChips()}};
@@ -44,30 +61,57 @@ function score(r,used,remainingBudget,mealBudget){
   }
   return s+Math.random()*0.35;
 }
+function childAgeFactor(age){age=Number(age)||8;return age<=3?.35:age<=6?.5:age<=10?.6:age<=14?.8:1}
+function familyScale(){return ((Number(settings.adults)||2)+(Number(settings.children)||0)*childAgeFactor(settings.childAge))/(2+childAgeFactor(8))}
+function scaleRecipe(r,mult){return {...r,ingredients:r.ingredients.map(([n,q,u])=>[n,Number((q*mult).toFixed(2)),u]),cost:Math.round(r.cost*mult)}}
 function makeMenu(){
-  let eligible=recipes.filter(r=>r.time<=settings.time&&!isExcluded(r)&&!restricted(r));
+  let eligible=recipes.filter(r=>!r.childOnly&&r.time<=settings.time&&!isExcluded(r)&&!restricted(r));
   if(!eligible.length){$('menu').innerHTML='<div class="empty">Нет блюд с текущими ограничениями. Увеличьте время или измените предпочтения.</div>';menu=[];save();renderShopping();return}
   const budget=Number(settings.budget)||0, mealCount=settings.days*3;
   const mealBudget=budget>0?budget/mealCount:Infinity;
   let used=new Set(),total=0;menu=[];
+  // Planned leftovers: cook a larger base portion at dinner, then use it as the foundation of next day's lunch.
+  const bases=eligible.filter(r=>r.leftoverKey&&eligible.some(f=>f.usesLeftover===r.leftoverKey&&f.type==='Обед'));
+  const carryPlans=new Map(),basePlans=new Map();
+  if(settings.leftovers&&settings.days>1&&bases.length){
+    const slots=[0];if(settings.days>=5)slots.push(3);
+    const plannedBaseIds=new Set();
+    slots.filter(d=>d<settings.days-1).forEach(d=>{
+      const base=bases.filter(r=>!plannedBaseIds.has(r.id)).sort((a,b)=>score(b,used,Infinity,mealBudget)-score(a,used,Infinity,mealBudget))[0];
+      if(base){const follow=eligible.find(r=>r.usesLeftover===base.leftoverKey&&r.type==='Обед');if(follow){plannedBaseIds.add(base.id);basePlans.set(d,base);carryPlans.set(d+1,follow)}}
+    });
+  }
   for(let d=0;d<settings.days;d++){
     let day=[];
     for(const type of ['Завтрак','Обед','Ужин']){
-      let pool=eligible.filter(r=>r.type===type&&!used.has(r.id));
+      let forced=type==='Обед'?carryPlans.get(d):type==='Ужин'?basePlans.get(d):null;
+      let pool=forced?[forced]:eligible.filter(r=>r.type===type&&!used.has(r.id));
       if(!pool.length)pool=eligible.filter(r=>r.type===type);
+      if(!pool.length)continue;
       const remaining=budget>0?Math.max(0,budget-total):Infinity;
       pool.sort((a,b)=>score(b,used,remaining,mealBudget)-score(a,used,remaining,mealBudget));
-      const r=pool[0];used.add(r.id);total+=r.cost;day.push({...r,day:d+1,meal:type});
+      const r=scaleRecipe(pool[0],familyScale());used.add(r.id);total+=r.cost;
+      day.push({...r,day:d+1,meal:type,plannedLeftover:!!(r.leftoverKey||r.usesLeftover)});
+    }
+    if(Number(settings.children)>0&&settings.childMenu!==false){
+      for(const type of ['Завтрак','Обед','Ужин']){
+        const cp=recipes.filter(r=>r.childOnly&&r.type===type&&r.time<=settings.time&&!isExcluded(r)&&!restricted(r));
+        if(cp.length){
+          const ix=(d*2+(type==='Завтрак'?0:type==='Обед'?1:2))%cp.length;
+          const childDish=scaleRecipe(cp[ix],Number(settings.children)||1);total+=childDish.cost;
+          day.push({...childDish,day:d+1,meal:`Ребёнку · ${type}`,childOnly:true,plannedLeftover:false});
+        }
+      }
     }
     menu.push(day);
   }
   $('summary').textContent=budget>0&&total>budget
-    ?`${settings.days} дней · ориентировочно ${total.toLocaleString('ru-RU')} ₽. Выше бюджета на ${(total-budget).toLocaleString('ru-RU')} ₽ — попробуйте увеличить бюджет или сократить период. Цены демонстрационные.`
-    :`${settings.days} дней · 2 взрослых и ребёнок 8 лет · ориентировочно ${total.toLocaleString('ru-RU')} ₽. Цены демонстрационные.`;
+    ?`${settings.days} дней · ориентировочно ${total.toLocaleString('ru-RU')} ₽ (демо-цены). Выше бюджета на ${(total-budget).toLocaleString('ru-RU')} ₽ — попробуйте увеличить бюджет или сократить период. Цены демонстрационные.`
+    :`${settings.days} дней · ${settings.adults||2} взрослых${Number(settings.children)>0?` · детей: ${settings.children}, возраст ${settings.childAge} лет`:''} · ориентировочно ${total.toLocaleString('ru-RU')} ₽. Пока используются демонстрационные цены; магазин: ${$('store').selectedOptions[0].text}.`;
   save();renderMenu();renderShopping();
 }
-function renderMenu(){if(!menu.length)return;let html='';menu.forEach((day,i)=>{html+=`<article class="day"><h3>День ${i+1}</h3>`;day.forEach(r=>{html+=`<div class="meal"><div class="mealtype">${r.meal}</div><div><div class="mealname">${r.name}</div><div class="meta">${r.time} мин · ${r.method} · условно ${r.cost} ₽</div><details class="recipe"><summary>Рецепт и ингредиенты</summary><strong>Ингредиенты на семью</strong><ul>${r.ingredients.map(x=>`<li>${x[0]} — ${x[1]} ${x[2]}</li>`).join('')}</ul><strong>Приготовление</strong><ol>${r.steps.map(s=>`<li>${s}</li>`).join('')}</ol></details><button class="replace" data-id="${r.id}" data-day="${i}" data-meal="${r.meal}">Заменить блюдо</button></div></div>`});html+='</article>'});$('menu').innerHTML=html;$('menu').querySelectorAll('.replace').forEach(b=>b.onclick=()=>replaceMeal(+b.dataset.day,b.dataset.meal,+b.dataset.id))}
+function renderMenu(){if(!menu.length)return;let html='';menu.forEach((day,i)=>{html+=`<article class="day"><h3>День ${i+1}</h3>`;day.forEach(r=>{html+=`<div class="meal"><div class="mealtype">${r.meal}</div><div><div class="mealname">${r.name}${r.childOnly?'<span class="child-badge">Детское блюдо</span>':''}</div><div class="meta">${r.time} мин · ${r.method} · условно ${r.cost} ₽</div>${r.leftoverTitle?`<div class="meal-note">${r.leftoverTitle}</div>`:''}<details class="recipe"><summary>Рецепт и ингредиенты</summary><strong>Ингредиенты на семью</strong><ul>${r.ingredients.map(x=>`<li>${x[0]} — ${x[1]} ${x[2]}</li>`).join('')}</ul><strong>Приготовление</strong><ol>${r.steps.map(s=>`<li>${s}</li>`).join('')}</ol></details>${r.childOnly?'':'<button class="replace" data-id="'+r.id+'" data-day="'+i+'" data-meal="'+r.meal+'">Заменить блюдо</button>'}</div></div>`});html+='</article>'});$('menu').innerHTML=html;$('menu').querySelectorAll('.replace').forEach(b=>b.onclick=()=>replaceMeal(+b.dataset.day,b.dataset.meal,+b.dataset.id))}
 function replaceMeal(day,meal,id){let blocked=new Set(menu.flat().filter(x=>x.id!==id).map(x=>x.id));let pool=recipes.filter(r=>r.type===meal&&r.id!==id&&!blocked.has(r.id)&&r.time<=settings.time&&!isExcluded(r)&&!restricted(r));if(!pool.length)pool=recipes.filter(r=>r.type===meal&&r.id!==id&&r.time<=settings.time&&!isExcluded(r)&&!restricted(r));if(!pool.length){alert('Нет подходящей замены. Попробуйте изменить фильтры.');return}menu[day]=menu[day].map(x=>x.meal===meal?pool.sort((a,b)=>score(b,new Set()))[0]:x);save();renderMenu();renderShopping()}
 function renderShopping(){if(!menu.length)return;let map=new Map();menu.flat().forEach(r=>r.ingredients.forEach(([name,q,u])=>{let key=name+'|'+u;if(!map.has(key))map.set(key,{name,q:0,u});map.get(key).q+=q}));let items=[...map.values()].sort((a,b)=>a.name.localeCompare(b.name,'ru'));let pantry=(settings.pantry||[]).map(normalized);let html='<div class="shopping-list">';items.forEach((x,i)=>{let key=x.name+'|'+x.u;if(pantry.some(v=>v&&normalized(x.name).includes(v)))return;let ck=checked.includes(key);html+=`<label class="grocery ${ck?'checked':''}"><input type="checkbox" data-key="${key.replace(/"/g,'&quot;')}" ${ck?'checked':''}><span>${x.name} — ${Number(x.q.toFixed(2))} ${x.u}</span></label>`});html+='</div>';$('shoppingList').innerHTML=html;$('shoppingList').querySelectorAll('input').forEach(c=>c.onchange=()=>{let k=c.dataset.key;checked=c.checked?[...checked,k]:checked.filter(x=>x!==k);save();renderShopping()})}
 $('generate').onclick=makeMenu;$('print').onclick=()=>window.print();$('clearChecked').onclick=()=>{checked=[];save();renderShopping()};$('reset').onclick=()=>{if(confirm('Сбросить настройки к первоначальным?')){settings=structuredClone(defaultSettings);menu=[];checked=[];save();location.reload()}};
-renderAllChips();if(menu.length){renderMenu();renderShopping();$('summary').textContent=`Сохранённое меню · ${menu.length} дней · 2 взрослых и ребёнок 8 лет`}
+renderAllChips();if(menu.length){renderMenu();renderShopping();$('summary').textContent=`Сохранённое меню · ${menu.length} дней · магазин: ${$('store').selectedOptions[0].text}. Цены пока демонстрационные.`}
