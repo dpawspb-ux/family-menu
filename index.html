@@ -29,6 +29,8 @@
         <label id="childAgeWrap">Возраст ребёнка<select id="childAge"><option value="2">2–3 года</option><option value="4">4–6 лет</option><option value="8" selected>7–10 лет</option><option value="11">11–14 лет</option><option value="15">15+ лет</option></select></label>
       </div>
       <label class="child-menu-toggle"><input id="childMenu" type="checkbox" checked> Добавлять отдельные простые блюда для ребёнка</label>
+      <label class="child-menu-toggle"><input id="childSnack" type="checkbox" checked> Добавлять ежедневный перекус ребёнку</label>
+      <small>Простые варианты: йогурт с фруктом, бутерброд с сыром или готовый пирожок с кефиром. Перекус входит в список покупок.</small>
       <small>Детское меню не заменяет взрослое: ребёнку предлагаются более простые блюда и мягкие вкусы. При необходимости их можно приготовить отдельно.</small>
     </section>
     <label>Период<select id="days"><option value="3">3 дня</option><option value="5">5 дней</option><option value="7" selected>7 дней</option></select></label>
@@ -40,6 +42,15 @@
     <label class="preference-group group-methods">Способы приготовления<div class="chips" id="methods"></div></label>
     <label class="preference-group group-excluded">Исключить продукты <small>Выбранные продукты выделяются красным; можно добавить свой</small><div class="chips" id="excluded"></div><div class="addline"><input id="customIngredient" placeholder="Например, сельдерей"><button id="addIngredient" type="button">+</button></div></label>
     <label class="preference-group group-restrictions">Аллергии и ограничения<div class="chips" id="restrictions"></div><small>Перед приготовлением всегда проверяйте состав продуктов и маркировку аллергенов.</small></label>
+    <section class="preference-group group-diet" aria-label="Режим питания">
+      <strong>Режим питания</strong><small>Фильтр влияет на блюда и продукты меню</small>
+      <div class="diet-options" id="dietModes">
+        <button type="button" class="diet-choice" data-diet="normal">Обычное меню</button>
+        <button type="button" class="diet-choice" data-diet="meatless">Постное — без мяса</button>
+        <button type="button" class="diet-choice" data-diet="strict">Строгий пост — только растительное</button>
+      </div>
+      <small>«Без мяса» допускает рыбу, яйца и молочные продукты. «Строгий пост» исключает мясо, рыбу, молочные продукты и яйца. Это пищевой фильтр, не календарь постных дней.</small>
+    </section>
     <label class="child-menu-toggle"><input id="leftovers" type="checkbox" checked> Планировать готовку с запасом и использовать остатки на следующий день</label>
     <label>Продукты, которые уже есть дома <small>Перечислите через запятую — они не попадут в покупки</small><textarea id="pantry" rows="3" placeholder="Рис, макароны, масло"></textarea></label>
     <button class="primary" id="generate">Составить меню</button>
@@ -51,13 +62,13 @@
     <section class="panel shopping"><div class="sectionhead"><div><h2>Покупки</h2><p>Всё необходимое — в одном списке</p></div><button class="secondary" id="clearChecked">Снять отметки</button></div><div id="shoppingList"><p class="empty">Список появится после генерации меню.</p></div>
 <div class="catalog-panel">
   <div class="catalog-head">
-    <div><h3>Подбор реальных товаров</h3><p>Сначала соответствие ингредиенту, затем цена</p></div>
-    <label class="catalog-upload">Загрузить каталог<input id="catalogFile" type="file" accept=".json,.gz,application/json,application/gzip"></label>
+    <div><h3>Стоимость корзины и товары выбранной сети</h3><p>Подбор по выбранному магазину: сначала подходящий продукт, затем цена</p></div>
+
   </div>
-  <div id="catalogStatus" class="catalog-status">Каталог подключён из products.json. Цены ориентировочные по сети; проверяйте ценник на полке.</div>
+  <div id="catalogBasketTotal" class="catalog-basket-total">Расчёт корзины появится после составления меню.</div><div id="catalogStatus" class="catalog-status">Каталог подключён из products.json. Цены ориентировочные по сети; проверяйте ценник на полке.</div>
   <div id="productMatches"></div>
   <div class="catalog-source"><b>Каталог:</b> стартовый ассортимент сформирован по открытым каталогам Пятёрочки и Ленты. Цены справочные и могут различаться по магазину и карте лояльности.</div>
-  <button class="secondary" id="downloadCatalogTemplate" type="button">Скачать шаблон каталога</button>
+
 </div>
 </section>
   </section>

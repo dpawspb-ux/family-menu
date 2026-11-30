@@ -190,3 +190,25 @@ footer{max-width:1440px;margin:0 auto;text-align:center;color:#8a8a90;font-size:
   border-radius:9px;background:#e2e2e9;font-size:14px;
 }
 .settings>label:not(.preference-group){padding-top:2px}
+
+/* Diet filter buttons */
+.preference-group.group-diet{border-left:3px solid #6b9b75!important}
+.diet-options{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0}
+.diet-choice{appearance:none;display:block;width:100%;text-align:left;border:1px solid #c9c9d2;
+  background:#fafafd;color:#303039;border-radius:12px;padding:11px 13px;font:inherit;
+  font-weight:600;cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.diet-choice:hover{background:#f0f0f5;border-color:#9696a3}
+.diet-choice.active{background:#e5f1e7;border:1.5px solid #4f9861;color:#236b35;box-shadow:0 2px 6px rgba(30,100,45,.10)}
+/* In-app estimated basket: integrated into the shopping area */
+.catalog-basket-total{padding:15px 16px;margin:10px 0 14px;border:1px solid #c8d8c9;
+  border-radius:15px;background:linear-gradient(180deg,#f3f8f2,#eaf2e9)}
+.basket-total-main{font-size:16px;line-height:1.4;color:#244a2c}
+.basket-total-main strong{font-size:22px;letter-spacing:-.3px}
+.basket-total-sub{font-size:12px;line-height:1.55;color:#5d6e5f;margin-top:5px}
+.catalog-status{border-radius:10px;background:#ededf2;padding:9px 11px}
+
+.day-meal-controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:8px 0 12px;padding:8px 10px;background:#f0f0f4;border:1px solid #d9d9e0;border-radius:12px}
+.day-meal-controls span{font-size:12px;color:#666672;margin-right:2px}
+.skip-meal{border:1px solid #c9c9d2;background:#fff;color:#555560;border-radius:9px;padding:5px 10px;font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+.skip-meal.active{background:#fff0f0;color:#a52a2a;border-color:#d97c7c;box-shadow:inset 0 0 0 1px rgba(180,45,45,.08)}
+.skip-meal:hover{border-color:#a4a4b0}
