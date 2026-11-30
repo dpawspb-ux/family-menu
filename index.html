@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb"><title>Семейное меню</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="brand">🍲 <span>Семейное меню</span></div><div class="sub">Планируем вкусно и без лишних покупок</div></header>
+<main class="layout">
+  <aside class="panel settings">
+    <h1>Настройки меню</h1>
+    <label>Период<select id="days"><option value="3">3 дня</option><option value="5">5 дней</option><option value="7" selected>7 дней</option></select></label>
+    <label>Бюджет на весь период, ₽<input id="budget" type="number" min="0" step="500" value="7000"></label>
+    <label>Максимум времени на приготовление<select id="time"><option value="20">20 минут</option><option value="30" selected>30 минут</option><option value="45">45 минут</option><option value="60">60 минут</option></select></label>
+    <label>Стиль меню<select id="novelty"><option value="familiar">Больше привычных блюд</option><option value="balanced" selected>Знакомое + новое</option><option value="new">Больше новых блюд</option></select></label>
+    <label>Любимые направления <small>Можно выбрать несколько</small><div class="chips" id="cuisines"></div></label>
+    <label>Любимые вкусы<div class="chips" id="flavors"></div></label>
+    <label>Способы приготовления<div class="chips" id="methods"></div></label>
+    <label>Исключить продукты <small>Нажмите, чтобы выбрать; можно добавить свой</small><div class="chips" id="excluded"></div><div class="addline"><input id="customIngredient" placeholder="Например, сельдерей"><button id="addIngredient" type="button">+</button></div></label>
+    <label>Аллергии и ограничения<div class="chips" id="restrictions"></div><small>Перед приготовлением всегда проверяйте состав продуктов и маркировку аллергенов.</small></label>
+    <label>Продукты, которые уже есть дома <small>Перечислите через запятую — они не попадут в покупки</small><textarea id="pantry" rows="3" placeholder="Рис, макароны, масло"></textarea></label>
+    <button class="primary" id="generate">Составить меню</button>
+    <button class="secondary" id="reset">Сбросить настройки</button>
+  </aside>
+  <section class="content">
+    <div class="sectionhead"><div><h2>Меню на неделю</h2><p id="summary">На 2 взрослых и ребёнка 8 лет</p></div><button class="secondary" id="print">Печать</button></div>
+    <div id="menu" class="menu"><div class="empty">Нажмите «Составить меню», чтобы получить план питания.</div></div>
+    <section class="panel shopping"><div class="sectionhead"><div><h2>Список покупок</h2><p>Ингредиенты из выбранного меню, объединённые по продуктам</p></div><button class="secondary" id="clearChecked">Снять отметки</button></div><div id="shoppingList"><p class="empty">Список появится после генерации меню.</p></div></section>
+  </section>
+</main>
+<footer>Прототип · Цены и наличие в магазинах пока не подключены</footer>
+<script src="app.js"></script>
+</body></html>
